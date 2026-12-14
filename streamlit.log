@@ -1,0 +1,10 @@
+2026-12-14 18:05:32.452 Uvicorn server started on :::8501
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://172.16.106.131:8501
+  External URL: http://103.174.120.78:8501
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  75%|#######5  | 150/199 [00:00<00:00, 1494.27it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 1924.34it/s]
