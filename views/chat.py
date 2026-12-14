@@ -24,15 +24,15 @@ if not messages:
     with empty.container():
         st.markdown(f'<div class="greet">{greeting()}<small>Tanyakan apa saja tentang peraturan '
                     f'dalam dokumen Anda.</small></div>', unsafe_allow_html=True)
-        with st.form("ask", clear_on_submit=True, border=False):
-            left, right = st.columns([8, 1.3], vertical_alignment="center")
-            txt = left.text_input("Pertanyaan", placeholder="Tanyakan sesuatu tentang peraturan...",
-                                  label_visibility="collapsed", disabled=col is None)
-            sent = right.form_submit_button("Kirim", type="primary", width="stretch", disabled=col is None)
+        # chat_input di dalam container tampil inline (bukan menempel di bawah):
+        # textarea yang memanjang otomatis, Enter = kirim, Shift+Enter = baris baru
+        with st.container(key="ask_box"):
+            txt = st.chat_input("Tanyakan sesuatu tentang peraturan...", key="ask_first",
+                                disabled=col is None)
         n = f"{col.count()} chunk" if col is not None else "indeks belum ada"
         st.markdown(f'<div class="meta-row"><span>Cakupan: {scope}</span>'
                     f'<span>{n} · top-k {c["k"]}</span></div>', unsafe_allow_html=True)
-    if sent and txt.strip():
+    if txt and txt.strip():
         q = txt.strip()
         empty.empty()          # sembunyikan sapaan begitu pertanyaan dikirim
 else:

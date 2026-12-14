@@ -1,13 +1,34 @@
+# Dua tema: pengguna memilih lewat menu ⋮ → Settings → Theme (bawaan: ikut sistem).
+# Warna kustom di style.css berganti otomatis mengikuti tema yang aktif (lihat ui_common.inject_css).
 [theme]
-base = "dark"
-primaryColor = "#d97757"
-backgroundColor = "#1b1b1b"
-secondaryBackgroundColor = "#262626"
-textColor = "#ececec"
 font = "sans serif"
+baseRadius = "none"
+
+[theme.dark]
+primaryColor = "#d4af37"
+backgroundColor = "#131a27"
+secondaryBackgroundColor = "#1b2433"
+textColor = "#eef2f8"
+
+[theme.dark.sidebar]
+backgroundColor = "#0b1c3d"
+secondaryBackgroundColor = "#16305d"
+textColor = "#e3e9f3"
+
+[theme.light]
+primaryColor = "#b8901f"
+backgroundColor = "#f5f7fb"
+secondaryBackgroundColor = "#e8edf6"
+textColor = "#0b1f45"
+
+[theme.light.sidebar]
+backgroundColor = "#0b1c3d"
+secondaryBackgroundColor = "#16305d"
+textColor = "#e3e9f3"
 
 [client]
-toolbarMode = "minimal"
+# "viewer" agar menu ⋮ → Settings (pilihan tema) tetap tersedia
+toolbarMode = "viewer"
 
 [browser]
 gatherUsageStats = false

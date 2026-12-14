@@ -70,9 +70,41 @@ def stream_answer(q, hits, temperature, show_think) -> tuple[str, str]:
     return answer, thinking
 
 
+# Mendeteksi tema aktif dari warna teks aplikasi lalu menandai <html data-theme="light|dark">,
+# sehingga variabel warna di style.css ikut berganti saat pengguna mengubah tema.
+# Skrip yang sama menandai menu sidebar yang aktif (data-active="1").
+# (st.context.theme tidak diperbarui saat tema diganti dari menu, lihat streamlit#11920.)
+_THEME_WATCH = """<span class="theme-probe"></span><script>
+(function () {
+  if (window.__tpThemeWatch) return;
+  window.__tpThemeWatch = true;
+  const sync = () => {
+    const app = document.querySelector('.stApp');
+    if (!app) return;
+    // Baca warna TEKS tema (tidak pernah ditimpa style.css). Jangan baca warna latar:
+    // latar .stApp diwarnai oleh style.css sendiri sehingga deteksi bisa terkunci di mode lama.
+    const m = getComputedStyle(app).color.match(/\\d+/g);
+    if (!m) return;
+    const lum = 0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2];
+    const t = lum < 128 ? 'light' : 'dark';   // teks gelap = tema terang
+    if (document.documentElement.dataset.theme !== t) document.documentElement.dataset.theme = t;
+    // tandai menu sidebar untuk halaman yang sedang dibuka (Streamlit tidak memberi penanda)
+    const here = location.pathname.replace(/\/+$/, '').split('/').pop();
+    document.querySelectorAll('[data-testid="stPageLink-NavLink"]').forEach(a => {
+      const on = (a.getAttribute('href') || '') === here ? '1' : '0';
+      if (a.dataset.active !== on) a.dataset.active = on;
+    });
+  };
+  sync();
+  setInterval(sync, 400);
+})();
+</script>"""
+
+
 def inject_css() -> None:
     css = (Path(__file__).parent / "style.css").read_text(encoding="utf-8")
     st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+    st.html(_THEME_WATCH, unsafe_allow_javascript=True)
 
 
 def greeting() -> str:

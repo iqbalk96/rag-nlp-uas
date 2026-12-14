@@ -18,20 +18,32 @@ nav = st.navigation(pages, position="hidden")  # navigasi dibuat manual di sideb
 st.session_state.setdefault("chat_id", None)  # None = percakapan baru (belum disimpan)
 
 with st.sidebar:
-    st.markdown('<div class="brand">Tanya Pasal</div>', unsafe_allow_html=True)
-    if st.button("Percakapan baru", width="stretch", type="primary"):
+    st.markdown(
+        '<div class="brand">'
+        '<div class="brand-emblem">⚖</div>'
+        '<div class="brand-text"><div class="brand-name">Tanya Pasal</div>'
+        '<div class="brand-sub">Asisten Peraturan Perundang-undangan</div></div>'
+        '</div>', unsafe_allow_html=True)
+    if st.button("Percakapan baru", key="new_chat", icon=":material/edit_square:",
+                 width="stretch", type="primary"):
         st.session_state.chat_id = None
         st.switch_page("views/chat.py")
-    st.page_link("views/settings.py", label="Pengaturan")
-    st.page_link("views/evaluation.py", label="Evaluasi")
+
+    st.markdown('<div class="side-label">Menu</div>', unsafe_allow_html=True)
+    st.page_link("views/settings.py", label="Pengaturan", icon=":material/tune:")
+    st.page_link("views/evaluation.py", label="Evaluasi", icon=":material/fact_check:")
 
     chats = chat_store.list_chats()
-    st.caption("Riwayat" if chats else "Belum ada riwayat")
+    st.markdown(f'<div class="side-label">{"Riwayat" if chats else "Belum ada riwayat"}</div>',
+                unsafe_allow_html=True)
     for ch in chats:
         active = ch["id"] == st.session_state.chat_id
         if st.button(ch["title"], key=f"hist_{ch['id']}", width="stretch",
-                     type="primary" if active else "secondary", disabled=active):
+                     type="tertiary" if active else "secondary", disabled=active):
             st.session_state.chat_id = ch["id"]
             st.switch_page("views/chat.py")
+
+    st.markdown('<div class="side-foot">Jawaban bersumber dari dokumen peraturan yang diindeks. '
+                'Selalu periksa pasal aslinya.</div>', unsafe_allow_html=True)
 
 nav.run()

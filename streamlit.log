@@ -8,3 +8,19 @@
 
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  75%|#######5  | 150/199 [00:00<00:00, 1494.27it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 1924.34it/s]
+2026-12-14 18:30:07.541 ::1:55200 - "GET / HTTP/1.1" 304
+2026-12-14 18:30:08.154 ::1:55200 - "GET /_stcore/health HTTP/1.1" 200
+2026-12-14 18:30:08.155 ::1:56164 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-12-14 18:30:08.173 ::1:60623 - "WebSocket /_stcore/stream" [accepted]
+2026-12-14 18:30:08.173 connection open
+2026-12-14 18:30:09.150 ::1:56164 - "GET /static/js/Html.DDl-E3TH.js HTTP/1.1" 200
+2026-12-14 18:30:09.152 ::1:55200 - "GET /static/js/purify.es.B9ve_eFf.js HTTP/1.1" 200
+2026-12-14 18:30:09.154 ::1:59444 - "GET /static/js/remark-emoji.BiYHlDvj.js HTTP/1.1" 200
+2026-12-14 18:30:09.154 ::1:63170 - "GET /static/js/lib.CQXimEhy.js HTTP/1.1" 200
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  15%|#5        | 30/199 [00:00<00:00, 292.34it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 1316.81it/s]
+2026-12-14 18:36:09.204 ::1:63121 - "GET / HTTP/1.1" 304
+2026-12-14 18:36:10.641 ::1:63121 - "GET /_stcore/health HTTP/1.1" 200
+2026-12-14 18:36:10.642 ::1:50748 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-12-14 18:36:10.660 ::1:51946 - "WebSocket /_stcore/stream" [accepted]
+2026-12-14 18:36:10.660 connection open
+2026-12-14 18:36:25.249 ::1:59115 - "GET /static/media/SourceSansVF-Italic.ttf.Bt9VkdQ3.woff2 HTTP/1.1" 200

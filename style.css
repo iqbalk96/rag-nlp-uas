@@ -1,19 +1,91 @@
-/* Tema gelap bergaya asisten chat: sidebar datar, sapaan serif, input membulat di tengah */
-:root { --bg:#1b1b1b; --panel:#262626; --hover:#2c2c2c; --line:#333; --muted:#9a9a9a; --accent:#d97757; }
+/* Tema resmi: biru dongker + kuning keemasan (nuansa instansi hukum).
+   Dua mode: gelap (bawaan) dan terang (html[data-theme="light"], diset oleh ui_common.inject_css).
+   Sidebar tetap biru dongker di kedua mode. */
 
+/* ---------- palet ---------- */
+:root {
+  --gold:#d4af37; --gold-soft:#e8c862; --gold-deep:#a8841c;
+
+  /* sidebar (sama di kedua mode) */
+  --sb-top:#0f2347; --sb-bottom:#050f24; --sb-line:#22406e;
+  --sb-edge:#1c2f52; --sb-text:#d3dcea; --sb-muted:#94a6c4; --sb-hover:rgba(255,255,255,.06);
+
+  /* konten: mode gelap */
+  --bg:#131a27; --glow:transparent;
+  --surface:#1b2433; --bubble:#222e42; --line:#2c3a52;
+  --text:#eef2f8; --muted:#94a6c4; --placeholder:#7d90b0;
+  --accent-text:#e8c862;              /* emas yang terbaca di atas latar */
+  --gold-tint:rgba(212,175,55,.12);
+  --expander-bg:#182030;
+  --shadow:0 8px 28px rgba(0,0,0,.35);
+  --send-off-bg:#2c3a52; --send-off-fg:#8b98ad;
+}
+html[data-theme="light"] {
+  --bg:#f5f7fb; --glow:transparent;
+  --surface:#ffffff; --bubble:#e9eef8; --line:#d3dcea;
+  --text:#0b1f45; --muted:#5b6b88; --placeholder:#8a97ad;
+  --accent-text:#8a6a10;
+  --gold-tint:rgba(212,175,55,.16);
+  --expander-bg:#ffffff;
+  --shadow:0 6px 22px rgba(11,31,69,.08);
+  --send-off-bg:#e3e8f1; --send-off-fg:#8a97ad;
+}
+
+.stApp {
+  background: radial-gradient(1200px 500px at 50% -10%, var(--glow), transparent 70%), var(--bg);
+}
 .block-container { max-width: 820px; padding-top: 2.2rem; }
 header[data-testid="stHeader"] { background: transparent; }
+[data-testid="stElementContainer"]:has(.theme-probe) { display: none; }
+
+/* mode terang: header terang menyatu dengan area chat, pembatas tipis netral */
+html[data-theme="light"] header[data-testid="stHeader"] {
+  background: var(--bg); border-bottom: 1px solid var(--line);
+}
+html[data-theme="light"] header[data-testid="stHeader"] button,
+html[data-theme="light"] header[data-testid="stHeader"] svg { color: var(--muted); fill: var(--muted); }
 
 /* ---------- sidebar ---------- */
-[data-testid="stSidebar"] { background: var(--bg); border-right: 1px solid #272727; }
-[data-testid="stSidebar"] .brand {
-  font-family: Georgia, "Times New Roman", serif; font-size: 1.7rem; letter-spacing: .2px;
-  padding: .2rem .4rem 1rem .4rem; color: #f2f2f2;
+[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, var(--sb-top) 0%, var(--sb-bottom) 100%);
+  border-right: 1px solid var(--sb-edge);
 }
+[data-testid="stSidebarUserContent"] { padding-top: 1.2rem; }
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] { gap: .2rem; }
+
+.brand {
+  display:flex; align-items:center; gap:.8rem;
+  padding: .2rem .3rem 1.1rem .3rem; margin-bottom: .9rem;
+  border-bottom: 1px solid rgba(212,175,55,.35);
+}
+.brand-emblem {
+  flex: 0 0 46px; height: 46px; border-radius: 4px;
+  display:flex; align-items:center; justify-content:center; font-size: 1.45rem;
+  color: #081631;
+  background: radial-gradient(circle at 35% 30%, var(--gold-soft), var(--gold) 55%, var(--gold-deep));
+  box-shadow: 0 0 0 2px var(--sb-top), 0 0 0 3px var(--gold-deep), 0 4px 14px rgba(0,0,0,.35);
+}
+.brand-name {
+  font-family: Georgia, "Times New Roman", serif; font-size: 1.45rem; font-weight: 700;
+  color: var(--gold-soft); letter-spacing: .3px; line-height: 1.1;
+}
+.brand-sub { font-size: .7rem; color: var(--sb-muted); letter-spacing: .4px; text-transform: uppercase; margin-top: .25rem; }
+
+.side-label {
+  color: var(--gold); font-size: .7rem; font-weight: 600; letter-spacing: 1.2px;
+  text-transform: uppercase; padding: 1.3rem .75rem .45rem .75rem; margin-bottom: .3rem; opacity: .9;
+}
+.side-foot {
+  margin-top: 1.6rem; padding: .8rem .7rem; font-size: .72rem; line-height: 1.45;
+  color: var(--sb-muted); border-top: 1px solid var(--sb-line);
+}
+
+/* tombol & tautan di sidebar: rata kiri, datar */
 [data-testid="stSidebar"] .stButton > button {
-  background: transparent; border: none; box-shadow: none; color: #d6d6d6;
-  justify-content: flex-start; text-align: left; padding: .5rem .7rem; border-radius: 8px;
-  font-weight: 400; width: 100%;
+  background: transparent; border: none; box-shadow: none; color: var(--sb-text);
+  justify-content: flex-start; text-align: left; padding: .5rem .75rem; border-radius: 3px;
+  font-weight: 400; width: 100%; border-left: 3px solid transparent;
+  transition: background .15s, color .15s, border-color .15s;
 }
 [data-testid="stSidebar"] .stButton > button > div,
 [data-testid="stSidebar"] .stButton > button [data-testid="stMarkdownContainer"] {
@@ -22,53 +94,128 @@ header[data-testid="stHeader"] { background: transparent; }
 [data-testid="stSidebar"] .stButton > button p {
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; width: 100%;
 }
-[data-testid="stSidebar"] .stButton > button:hover { background: var(--hover); color: #fff; }
-/* baris aktif / "Percakapan baru" = abu-abu seperti item terpilih */
-[data-testid="stSidebar"] .stButton > button[kind="primary"],
+[data-testid="stSidebar"] .stButton > button:hover {
+  background: var(--sb-hover); color: #fff; border-left-color: rgba(212,175,55,.5);
+}
+/* riwayat yang sedang dibuka: penanda emas di kiri */
 [data-testid="stSidebar"] .stButton > button:disabled {
-  background: #333; color: #fff; opacity: 1;
+  background: #1a3766 !important; color: var(--gold-soft) !important; opacity: 1;
+  border-left-color: var(--gold) !important; font-weight: 500;
 }
+/* "Percakapan baru": tombol emas */
+[data-testid="stSidebar"] .st-key-new_chat button {
+  background: linear-gradient(180deg, var(--gold-soft), var(--gold));
+  color: #081631; font-weight: 600; justify-content: center;
+  border: 1px solid var(--gold-deep); border-left: 1px solid var(--gold-deep);
+  box-shadow: 0 3px 12px rgba(212,175,55,.18);
+}
+[data-testid="stSidebar"] .st-key-new_chat button > div { justify-content: center; }
+[data-testid="stSidebar"] .st-key-new_chat button:hover {
+  background: linear-gradient(180deg, #f1d679, var(--gold-soft)); color: #050f24;
+  border-left-color: var(--gold-deep);
+}
+
 [data-testid="stSidebar"] [data-testid="stPageLink-NavLink"] {
-  border-radius: 8px; padding: .5rem .7rem; color: #d6d6d6;
+  border-radius: 3px; padding: .45rem .75rem; border-left: 3px solid transparent;
 }
-[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"]:hover { background: var(--hover); }
-[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
-  color: var(--muted); font-size: .78rem; padding: 1rem .7rem .2rem .7rem; letter-spacing: .3px;
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"] p { color: var(--sb-text); }
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"]:hover {
+  background: var(--sb-hover); border-left-color: rgba(212,175,55,.5);
 }
-[data-testid="stSidebar"] hr { border-color: #2a2a2a; }
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"] span[data-testid="stIconMaterial"] { color: var(--gold); }
+[data-testid="stSidebar"] hr { border-color: var(--sb-line); }
 
 /* ---------- sapaan halaman kosong ---------- */
 .greet {
   font-family: Georgia, "Times New Roman", serif; font-size: 2.5rem; text-align: center;
-  margin: 22vh 0 1.6rem 0; color: #f2f2f2; line-height: 1.25;
+  margin: 20vh 0 1.8rem 0; color: var(--text); line-height: 1.25;
+}
+.greet::after {
+  content: ""; display:block; width: 64px; height: 3px; margin: 1rem auto 0 auto;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
 }
 .greet small { display:block; font-size: 1rem; color: var(--muted); font-family: sans-serif; margin-top:.6rem; }
 
-/* ---------- kolom input (halaman kosong) ---------- */
-[data-testid="stForm"] { border: none; padding: 0; }
-[data-testid="stTextInputRootElement"] {
-  background: #303030; border: 1px solid #3c3c3c; border-radius: 22px; height: 4.2rem;
+/* ---------- kolom pertanyaan (textarea) ---------- */
+[data-testid="stChatInput"] {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 4px;
+  box-shadow: var(--shadow); transition: border-color .15s, box-shadow .15s;
 }
-[data-testid="stTextInputRootElement"]:focus-within { border-color: #666; box-shadow: none; }
-[data-testid="stTextInputField"] {
-  background: transparent; padding: 0 1.4rem; font-size: 1.05rem; height: 100%; border: none;
+[data-testid="stChatInput"]:focus-within {
+  border-color: var(--gold); box-shadow: 0 0 0 3px rgba(212,175,55,.2), var(--shadow);
 }
-[data-testid="stTextInput"], .react-aria-TextField { height: 4.2rem; }
-[data-testid="stFormSubmitButton"] button { border-radius: 16px; height: 4.2rem; }
+[data-testid="stChatInput"] > div { background: transparent; border: none; }
+[data-testid="stChatInputTextArea"] {
+  background: transparent; color: var(--text); font-size: 1.02rem; line-height: 1.55;
+  caret-color: var(--gold-deep);
+}
+[data-testid="stChatInputTextArea"]::placeholder { color: var(--placeholder); }
+[data-testid="stChatInputSubmitButton"] {
+  background: var(--gold); color: #081631; border-radius: 3px;
+}
+[data-testid="stChatInputSubmitButton"]:hover:not(:disabled) { background: var(--gold-soft); }
+[data-testid="stChatInputSubmitButton"]:disabled { background: var(--send-off-bg); color: var(--send-off-fg); }
+[data-testid="stChatInputSubmitButton"] svg { fill: currentColor; color: currentColor; }
 
-/* ---------- kolom input (saat ada percakapan) ---------- */
-[data-testid="stChatInput"] { border-radius: 18px; background: #303030; border: 1px solid #3c3c3c; }
-[data-testid="stBottom"] > div { background: var(--bg); }
+/* halaman kosong: kotak lebih tinggi seperti textarea */
+.st-key-ask_box [data-testid="stChatInput"] { padding: .55rem .4rem .55rem .6rem; border-radius: 4px; }
+.st-key-ask_box [data-testid="stChatInputTextArea"] { min-height: 4.6rem; padding: .5rem .7rem; }
+
+/* saat ada percakapan: kolom di bawah */
+[data-testid="stBottom"] > div { background: transparent; }
+[data-testid="stBottomBlockContainer"] { background: linear-gradient(180deg, transparent, var(--bg) 35%); }
 [data-testid="stBottom"] [data-testid="stChatInput"] { max-width: 660px; margin: 0 auto; }
+
+/* ---------- tombol di area konten ---------- */
+[data-testid="stMain"] .stButton > button[kind="primary"],
+[data-testid="stMain"] [data-testid="stFormSubmitButton"] button {
+  background: var(--gold); border-color: var(--gold-deep); color: #081631; font-weight: 600;
+}
+[data-testid="stMain"] .stButton > button[kind="primary"]:hover { background: var(--gold-soft); }
+[data-testid="stMain"] .stButton > button[kind="secondary"] {
+  background: var(--surface); border-color: var(--line); color: var(--text);
+}
+[data-testid="stMain"] .stButton > button[kind="secondary"]:hover { border-color: var(--gold); color: var(--accent-text); }
 
 /* ---------- pesan ---------- */
 [data-testid="stChatMessageAvatarUser"], [data-testid="stChatMessageAvatarAssistant"] { display: none; }
 [data-testid="stChatMessage"] { background: transparent; padding: .5rem 0; gap: 0; }
 [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
-  background: #2b2b2b; border-radius: 16px; padding: .8rem 1.1rem;
+  background: var(--bubble); border: 1px solid var(--line); border-right: 3px solid var(--gold);
+  border-radius: 3px; padding: .8rem 1.1rem;
   width: fit-content; max-width: 88%; margin-left: auto;
 }
-[data-testid="stExpander"] { border: 1px solid var(--line); border-radius: 12px; background: transparent; }
-[data-testid="stStatusWidget"], [data-testid="stStatus"] { border-radius: 12px; }
+[data-testid="stExpander"] { border: 1px solid var(--line); border-radius: 3px; background: var(--expander-bg); }
+[data-testid="stExpander"] details { border: none; }
+[data-testid="stExpander"] summary:hover { color: var(--accent-text); }
+[data-testid="stStatusWidget"], [data-testid="stStatus"] { border-radius: 3px; }
+[data-testid="stMain"] code { color: var(--accent-text); }
+[data-testid="stMain"] h1 { color: var(--text); border-bottom: 3px solid var(--gold); padding-bottom: .4rem; display: inline-block; }
 
-.meta-row { display:flex; justify-content:space-between; color: var(--muted); font-size:.85rem; padding: .6rem .4rem 0 .4rem; }
+.meta-row { display:flex; justify-content:space-between; color: var(--muted); font-size:.85rem; padding: .7rem .6rem 0 .6rem; }
+
+/* gaya kotak: sudut tegas untuk tombol & kolom isian bawaan */
+[data-testid="stMain"] button, [data-testid="stSidebar"] button,
+.react-aria-ComboBox [role="group"], [data-testid="stTextInputRootElement"], [data-testid="stNumberInputContainer"],
+[data-testid="stExpander"] details, [data-testid="stAlert"] > div, [data-testid="stChatInput"] > div {
+  border-radius: 3px !important;
+}
+.brand-emblem { box-shadow: 0 0 0 2px var(--sb-top), 0 0 0 3px var(--gold-deep); }
+
+/* mode terang: header padat → beri ruang agar konten tidak tertutup */
+html[data-theme="light"] .block-container { padding-top: 4.6rem; }
+/* mode terang: kolom isian putih berbingkai, bukan abu-abu */
+html[data-theme="light"] .react-aria-ComboBox [role="group"],
+html[data-theme="light"] [data-testid="stTextInputRootElement"],
+html[data-theme="light"] [data-testid="stNumberInputContainer"] {
+  background: var(--surface); border: 1px solid var(--line);
+}
+html[data-theme="light"] .react-aria-ComboBox [role="group"]:focus-within,
+html[data-theme="light"] [data-testid="stTextInputRootElement"]:focus-within,
+html[data-theme="light"] [data-testid="stNumberInputContainer"]:focus-within { border-color: var(--gold-deep); }
+
+/* halaman aktif di menu sidebar: sama dengan riwayat aktif */
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"][data-active="1"] {
+  background: #1a3766; border-left-color: var(--gold);
+}
+[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"][data-active="1"] p { color: var(--gold-soft); }
