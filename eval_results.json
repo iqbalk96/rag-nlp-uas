@@ -1,0 +1,144 @@
+{
+  "retrieval": {
+    "hit@1": 0.5384615384615384,
+    "mrr@1": 0.5384615384615384,
+    "hit@2": 0.6923076923076923,
+    "mrr@2": 0.6153846153846154,
+    "hit@4": 0.7692307692307693,
+    "mrr@4": 0.6378205128205128,
+    "hit@8": 0.8461538461538461,
+    "mrr@8": 0.651007326007326,
+    "per_item": [
+      {
+        "id": "q01",
+        "rank": 1,
+        "top1_score": 0.876
+      },
+      {
+        "id": "q02",
+        "rank": 1,
+        "top1_score": 0.88
+      },
+      {
+        "id": "q03",
+        "rank": null,
+        "top1_score": 0.862
+      },
+      {
+        "id": "q04",
+        "rank": 1,
+        "top1_score": 0.886
+      },
+      {
+        "id": "q05",
+        "rank": 2,
+        "top1_score": 0.867
+      },
+      {
+        "id": "q06",
+        "rank": 1,
+        "top1_score": 0.904
+      },
+      {
+        "id": "q07",
+        "rank": 3,
+        "top1_score": 0.868
+      },
+      {
+        "id": "q08",
+        "rank": 1,
+        "top1_score": 0.914
+      },
+      {
+        "id": "q09",
+        "rank": null,
+        "top1_score": 0.86
+      },
+      {
+        "id": "q10",
+        "rank": null,
+        "top1_score": 0.905
+      },
+      {
+        "id": "q11",
+        "rank": null,
+        "top1_score": 0.872
+      },
+      {
+        "id": "q12",
+        "rank": 2,
+        "top1_score": 0.834
+      },
+      {
+        "id": "q13",
+        "rank": 1,
+        "top1_score": 0.912
+      },
+      {
+        "id": "q14",
+        "rank": 1,
+        "top1_score": 0.902
+      },
+      {
+        "id": "q15",
+        "rank": 1,
+        "top1_score": 0.896
+      },
+      {
+        "id": "q16",
+        "rank": 7,
+        "top1_score": 0.877
+      },
+      {
+        "id": "q17",
+        "rank": 2,
+        "top1_score": 0.894
+      },
+      {
+        "id": "q18",
+        "rank": 1,
+        "top1_score": 0.924
+      },
+      {
+        "id": "q19",
+        "rank": 1,
+        "top1_score": 0.926
+      },
+      {
+        "id": "q20",
+        "rank": 5,
+        "top1_score": 0.883
+      },
+      {
+        "id": "q21",
+        "rank": 1,
+        "top1_score": 0.869
+      },
+      {
+        "id": "q22",
+        "rank": 2,
+        "top1_score": 0.873
+      },
+      {
+        "id": "q23",
+        "rank": 1,
+        "top1_score": 0.891
+      },
+      {
+        "id": "q24",
+        "rank": 1,
+        "top1_score": 0.886
+      },
+      {
+        "id": "q25",
+        "rank": 1,
+        "top1_score": 0.899
+      },
+      {
+        "id": "q26",
+        "rank": 4,
+        "top1_score": 0.886
+      }
+    ]
+  }
+}

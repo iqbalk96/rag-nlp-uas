@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "q01",
+      "source": "perpres-no-40-tahun-2026.pdf",
+      "question": "Kejaksaan Negeri apa saja yang dibentuk dalam Perpres 40 Tahun 2026?",
+      "evidence": [
+        "Tana Tidung"
+      ],
+      "answer_keywords": [
+        "Tana Tidung",
+        "Raja Ampat"
+      ]
+    },
+    {
+      "id": "q02",
+      "source": "peraturan-polri-no-4-tahun-2026.pdf",
+      "question": "Berapa lama paling lama Sidang KKEP harus menjatuhkan putusan?",
+      "evidence": [
+        "paling lama 30 (tiga puluh) hari kerja"
+      ],
+      "answer_keywords": [
+        "30|tiga puluh"
+      ]
+    },
+    {
+      "id": "q03",
+      "source": "peraturan-polri-no-4-tahun-2026.pdf",
+      "question": "Berapa hari sebelum pemeriksaan surat panggilan harus disampaikan kepada terduga pelanggar?",
+      "evidence": [
+        "paling lambat 3 (tiga) hari kalender sebelum"
+      ],
+      "answer_keywords": [
+        "3|tiga"
+      ]
+    },
+    {
+      "id": "q04",
+      "source": "peraturan-polri-no-4-tahun-2026.pdf",
+      "question": "Berapa lama paling lama penempatan di Tempat Khusus bagi terduga pelanggar kode etik Polri?",
+      "evidence": [
+        "paling lama 20 (dua puluh) hari kalender"
+      ],
+      "answer_keywords": [
+        "20|dua puluh"
+      ]
+    },
+    {
+      "id": "q05",
+      "source": "peraturan-polri-no-4-tahun-2026.pdf",
+      "question": "Apa yang dimaksud dengan KKEP?",
+      "evidence": [
+        "untuk penegakan KEPP"
+      ],
+      "answer_keywords": [
+        "komisi",
+        "penegakan"
+      ]
+    },
+    {
+      "id": "q06",
+      "source": "peraturan-ojk-no-22-tahun-2026.pdf",
+      "question": "Berapa lama paling lama Bank ditetapkan sebagai Bank dalam penyehatan?",
+      "evidence": [
+        "paling lama 2 (dua) tahun"
+      ],
+      "answer_keywords": [
+        "2|dua"
+      ]
+    },
+    {
+      "id": "q07",
+      "source": "peraturan-ojk-no-22-tahun-2026.pdf",
+      "question": "Berapa rasio KPMM yang membuat Bank dapat ditetapkan sebagai Bank dalam resolusi?",
+      "evidence": [
+        "kurang dari 8%"
+      ],
+      "answer_keywords": [
+        "8"
+      ]
+    },
+    {
+      "id": "q08",
+      "source": "peraturan-ojk-no-23-tahun-2026.pdf",
+      "question": "Berapa lama paling lama BPR atau BPR Syariah ditetapkan dalam penyehatan?",
+      "evidence": [
+        "paling lama 2 (dua) tahun"
+      ],
+      "answer_keywords": [
+        "2|dua"
+      ]
+    },
+    {
+      "id": "q09",
+      "source": "peraturan-bpom-no-26-tahun-2026.pdf",
+      "question": "Apa yang dimaksud dengan CPPOB?",
+      "evidence": [
+        "disingkat CPPOB"
+      ],
+      "answer_keywords": [
+        "pedoman",
+        "aman"
+      ]
+    },
+    {
+      "id": "q10",
+      "source": "peraturan-bpom-no-26-tahun-2026.pdf",
+      "question": "Apa yang dimaksud dengan Izin Penerapan CPPOB?",
+      "evidence": [
+        "dokumen sah yang merupakan bukti"
+      ],
+      "answer_keywords": [
+        "bukti"
+      ]
+    },
+    {
+      "id": "q11",
+      "source": "peraturan-bpom-no-26-tahun-2026.pdf",
+      "question": "Apa yang dimaksud dengan Hari dalam peraturan BPOM tentang izin penerapan CPPOB?",
+      "evidence": [
+        "Hari adalah hari kerja"
+      ],
+      "answer_keywords": [
+        "hari kerja"
+      ]
+    },
+    {
+      "id": "q12",
+      "source": "peraturan-bpjph-no-11-tahun-2026.pdf",
+      "question": "Berapa jumlah anggota Majelis kode etik BPJPH minimal?",
+      "evidence": [
+        "paling sedikit berjumlah 3 (tiga) orang"
+      ],
+      "answer_keywords": [
+        "3|tiga",
+        "ganjil"
+      ]
+    },
+    {
+      "id": "q13",
+      "source": "permenkum-no-27-tahun-2026.pdf",
+      "question": "Dalam berapa hari Collecting Agent harus memberitahukan Keadaan Kahar kepada Ditjen AHU?",
+      "evidence": [
+        "paling lambat 14 (empat belas) hari kalender"
+      ],
+      "answer_keywords": [
+        "14|empat belas"
+      ]
+    },
+    {
+      "id": "q14",
+      "source": "permenkum-no-27-tahun-2026.pdf",
+      "question": "Dalam jangka waktu berapa pemohon harus membayar setelah menerima SPB?",
+      "evidence": [
+        "paling lama 7 (tujuh) hari kalender"
+      ],
+      "answer_keywords": [
+        "7|tujuh"
+      ]
+    },
+    {
+      "id": "q15",
+      "source": "uu-no-1-tahun-2024.pdf",
+      "question": "Berapa pidana penjara paling lama bagi yang menyebarkan muatan perjudian secara elektronik?",
+      "evidence": [
+        "muatan perjudian"
+      ],
+      "answer_keywords": [
+        "10|sepuluh"
+      ]
+    },
+    {
+      "id": "q16",
+      "source": "uu-no-1-tahun-2024.pdf",
+      "question": "Berapa pidana penjara paling lama untuk muatan elektronik yang melanggar kesusilaan?",
+      "evidence": [
+        "melanggar kesusilaan untuk diketahui umum"
+      ],
+      "answer_keywords": [
+        "6|enam"
+      ]
+    },
+    {
+      "id": "q17",
+      "source": "perpres-no-38-tahun-2026.pdf",
+      "question": "Apa fungsi Komite Pengembangan Kewirausahaan Nasional?",
+      "evidence": [
+        "wadah koordinasi"
+      ],
+      "answer_keywords": [
+        "koordinasi"
+      ]
+    },
+    {
+      "id": "q18",
+      "source": "perpres-no-38-tahun-2026.pdf",
+      "question": "Apa tujuan Pengembangan Kewirausahaan Nasional?",
+      "evidence": [
+        "meningkatkan kapasitas Wirausaha"
+      ],
+      "answer_keywords": [
+        "kapasitas"
+      ]
+    },
+    {
+      "id": "q19",
+      "source": "permenkeu-no-81-tahun-2026.pdf",
+      "question": "Kapan importir berstatus AEO atau MITA Kepabeanan dapat menyampaikan Dokumen Pelengkap Pabean?",
+      "evidence": [
+        "AEO atau MITA Kepabeanan"
+      ],
+      "answer_keywords": [
+        "akhir bulan"
+      ]
+    },
+    {
+      "id": "q20",
+      "source": "pp-no-44-tahun-2025.pdf",
+      "question": "Apa yang dimaksud dengan Surat Tagihan PNBP?",
+      "evidence": [
+        "Surat Tagihan PNBP adalah"
+      ],
+      "answer_keywords": [
+        "tagihan"
+      ]
+    },
+    {
+      "id": "q21",
+      "source": "pp-no-30-tahun-2026.pdf",
+      "question": "Berapa tarif PNBP untuk pengesahan akta pendirian koperasi di Kementerian Hukum?",
+      "evidence": [
+        "pengesahan akta pendirian koperasi"
+      ],
+      "answer_keywords": [
+        "nol rupiah|Rp0|0,00"
+      ]
+    },
+    {
+      "id": "q22",
+      "source": "pp-no-30-tahun-2026.pdf",
+      "question": "Apakah tarif PNBP Kementerian Hukum untuk pelatihan sudah termasuk biaya transportasi dan akomodasi peserta?",
+      "evidence": [
+        "tidak termasuk biaya transportasi, akomodasi"
+      ],
+      "answer_keywords": [
+        "tidak"
+      ]
+    },
+    {
+      "id": "q23",
+      "source": "perpres-no-37-tahun-2026.pdf",
+      "question": "Siapa yang menjadi Ketua pengarah tim koordinasi Rindekraf?",
+      "evidence": [
+        "Menteri Koordinator Bidang Pemberdayaan Masyarakat"
+      ],
+      "answer_keywords": [
+        "Pemberdayaan Masyarakat"
+      ]
+    },
+    {
+      "id": "q24",
+      "source": "permenkum-no-28-tahun-2026.pdf",
+      "question": "Apa yang dimaksud dengan Notaris Pengganti?",
+      "evidence": [
+        "Notaris Pengganti adalah"
+      ],
+      "answer_keywords": [
+        "sementara",
+        "cuti"
+      ]
+    },
+    {
+      "id": "q25",
+      "source": "permenkum-no-28-tahun-2026.pdf",
+      "question": "Apa yang dimaksud dengan Pejabat Sementara Notaris?",
+      "evidence": [
+        "Pejabat Sementara Notaris adalah"
+      ],
+      "answer_keywords": [
+        "meninggal"
+      ]
+    },
+    {
+      "id": "q26",
+      "source": "permenkum-no-28-tahun-2026.pdf",
+      "question": "Apa yang dimaksud dengan Protokol Notaris?",
+      "evidence": [
+        "Protokol Notaris adalah"
+      ],
+      "answer_keywords": [
+        "arsip negara"
+      ]
+    }
+  ],
+  "out_of_scope": [
+    {
+      "id": "oos1",
+      "question": "Siapa pemenang Piala Dunia 2022?"
+    },
+    {
+      "id": "oos2",
+      "question": "Bagaimana resep membuat rendang yang enak?"
+    },
+    {
+      "id": "oos3",
+      "question": "Siapa presiden Amerika Serikat saat ini?"
+    },
+    {
+      "id": "oos4",
+      "question": "Apa ibu kota negara Prancis?"
+    },
+    {
+      "id": "oos5",
+      "question": "Bagaimana cara kerja mesin jet pesawat?"
+    }
+  ]
+}

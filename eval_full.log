@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Pertanyaan: 26 (+5 di luar dokumen) | chunk di indeks: 4206
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 2734.98it/s]
+
+== Retrieval (16.8s) ==
+  k  Hit-rate     MRR
+  1     53.8%   0.538
+  2     69.2%   0.615
+  4     76.9%   0.638
+  8     84.6%   0.651
+Gagal masuk top-8: ['q03', 'q09', 'q10', 'q11']
+
+== Generasi (3341s) ==
+Answer accuracy : 76.9%
+Refusal accuracy: 100.0%
+
+Tersimpan: eval_results_full.json

@@ -1,0 +1,86 @@
+{
+ "2740dd8ba5e8": {
+  "title": "Berapa lama paling lama Bank ditetapkan…",
+  "created": 1797246563.8710039,
+  "updated": 1797246644.4578595,
+  "messages": [
+   {
+    "role": "user",
+    "text": "Berapa lama paling lama Bank ditetapkan sebagai Bank dalam penyehatan?"
+   },
+   {
+    "role": "assistant",
+    "text": "Paling lama Bank ditetapkan sebagai Bank dalam penyehatan adalah 2 (dua) tahun, termasuk perpanjangannya [1], [2], [3].",
+    "thinking": "Thinking Process:\n1.  **Analyze the Request:** The user wants to know the maximum duration for a Bank to be designated as a \"Bank dalam penyehatan\" (Bank in rehabilitation/remediation), based *only* on the provided context.\n2.  **Scan the Context for Keywords:** I need to look for terms like \"jangka waktu,\" \"penyehatan,\" \"paling lama,\" and \"Bank.\"\n3.  **Examine Context [1]:**\n    *   \"Angka 1 Pasal 61 Huruf a Jangka waktu penetapan Bank sebagai Bank dalam penyehatan paling lama 2 (dua) tahun dimaksud termasuk dengan perpanjangannya.\" (Maximum duration is 2 years, including extensions.)\n    *   \"Jangka waktu penetapan Bank dalam penyehatan oleh Otoritas Jasa Keuangan dimaksud dapat kurang dari 2 (dua) tahun...\" (Can be less than 2 years.)\n    *   \"Contoh: Bank ditetapkan sebagai Bank dalam penyehatan untuk jangka waktu 1 (satu) tahun.\" (Example: 1 year.)\n    *   \"...Otoritas Jasa Keuangan dapat memberikan perpanjangan jangka waktu penetapan Bank sebagai Bank dalam penyehatan paling lama 1 (satu) tahun.\" (Extension can be up to 1 year.)\n    *   \"Keseluruhan jangka waktu penetapan Bank sebagai Bank dalam penyehatan termasuk perpanjangannya tidak melebihi 2 (dua) tahun.\" (Total duration including extensions does not exceed 2 years.)\n4.  **Examine Context [2]:**\n    *   \"Keseluruhan jangka waktu penetapan Bank sebagai Bank dalam penyehatan termasuk perpanjangannya tidak melebihi 2 (dua) tahun.\" (Total duration including extensions does not exceed 2 years.)\n5.  **Examine Context [3]:**\n    *   \"Pasal 61 Otoritas Jasa Keuangan menetapkan Bank sebagai Bank dalam penyehatan untuk jangka waktu: a. paling lama 2 (dua) tahun terhitung sejak tanggal surat pemberitahuan tertulis Otoritas Jasa Keuangan kepada Bank; atau b. sesuai dengan berakhirnya penempatan dana Lembaga Penjamin Simpanan...\" (Maximum duration is 2 years.)\n6.  **Examine Context [4]:**\n    *   \"...Bank Perekonomian Rakyat Syariah dengan jangka waktu penetapan bank dalam penyehatan paling lama 1 (satu) tahun dinyatakan tetap berlaku...\" (Specific case: 1 year.)\n    *   \"...Otoritas Jasa Keuangan dapat memperpanjang jangka waktu BPR dan BPR Syariah dalam penyehatan menjadi paling lama 2 (dua) tahun...\" (Extension can be up to 2 years.)\n7.  **Synthesize the Answer:** The general maximum duration mentioned across the context is 2 tahun (two years).\n\n8.  **Final Check:** The question asks for the *paling lama* (maximum duration). Context [1], [2], and [3] explicitly state that the total duration including extensions does not exceed 2 years.\n\n9.  **Formulate the Response:** State the maximum duration based on the evidence.",
+    "hits": [
+     {
+      "source": "peraturan-ojk-no-22-tahun-2026.pdf",
+      "page": 12,
+      "text": "Angka 1 Pasal 61 Huruf a Jangka waktu penetapan Bank sebagai Bank dalam penyehatan paling lama 2 (dua) tahun dimaksud termasuk dengan perpanjangannya. Jangka waktu penetapan Bank dalam penyehatan oleh Otoritas Jasa Keuangan dimaksud dapat kurang dari 2 (dua) tahun dengan mempertimbangkan permasalahan dan ketahanan kondisi keuangan serta potensi Bank untuk kembali dalam status pengawasan normal. Contoh: Bank ditetapkan sebagai Bank dalam penyehatan untuk jangka waktu 1 (satu) tahun. Dalam hal berdasarkan hasil evaluasi Otoritas Jasa Keuangan, Bank masih memerlukan waktu untuk melaksanakan langkah penyehatan , Otoritas Jasa Keuangan dapat memberikan perpanjangan jangka waktu penetapan Bank sebagai Bank dalam penyehatan paling lama 1 (satu) tahun.",
+      "score": 0.9040958881378174
+     },
+     {
+      "source": "peraturan-ojk-no-22-tahun-2026.pdf",
+      "page": 12,
+      "text": "enyehatan , Otoritas Jasa Keuangan dapat memberikan perpanjangan jangka waktu penetapan Bank sebagai Bank dalam penyehatan paling lama 1 (satu) tahun. Keseluruhan jangka waktu penetapan Bank sebagai Bank dalam penyehatan termasuk perpanjangannya tidak melebihi 2 (dua) tahun. Huruf b Jangka waktu berakhirnya penempatan dana Lembaga Penjamin Simpanan sesuai dengan ketentuan peraturan perundang -undangan mengenai penempatan dana Lembaga Penjamin Simpanan. Angka 2 Pasal 63 Huruf a Angka 1 Penilaian Otoritas Jasa Keuangan bahwa Bank tidak dapat disehatkan sesuai dengan kewenangannya antara lain penerapan Rencana Aksi Pemulihan selama jangka waktu Bank dalam penyehatan sudah tidak memungkinkan lagi untuk meningkatkan rasio kewajiban",
+      "score": 0.8902581930160522
+     },
+     {
+      "source": "peraturan-ojk-no-22-tahun-2026.pdf",
+      "page": 3,
+      "text": "- 3 - 1. Ketentuan Pasal 61 diubah sehingga berbunyi sebagai berikut: Pasal 61 Otoritas Jasa Keuangan menetapkan Bank sebagai Bank dalam penyehatan untuk jangka waktu: a. paling lama 2 (dua) tahun terhitung sejak tanggal surat pemberitahuan tertulis Otoritas Jasa Keuangan kepada Bank; atau b. sesuai dengan berakhirnya penempatan dana Lembaga Penjamin Simpanan, dalam hal Bank menerima penempatan dana dari Lembaga Penjamin Simpanan. 2. Ketentuan Pasal 63 diubah sehingga berbunyi sebagai berikut: Pasal 63 Otoritas Jasa Keuangan menetapkan Bank sebagai Bank dalam resolusi sebagaimana dimaksud dalam Pasal 59 huruf c dalam hal Bank mengalami kesulitan keuangan dan membahayakan kelangsungan usahanya serta tidak dapat disehatkan, jika memenuhi kriteria: a.",
+      "score": 0.8853985071182251
+     },
+     {
+      "source": "peraturan-ojk-no-23-tahun-2026.pdf",
+      "page": 6,
+      "text": "akyat dan Bank Perekonomian Rakyat Syariah dengan jangka waktu penetapan bank dalam penyehatan paling lama 1 (satu) tahun dinyatakan tetap berlaku; b. terhadap BPR dan BPR Syariah yang telah ditetapkan sebagai BPR dan BPR Syariah dalam penyehatan untuk jangka waktu paling lama 1 (satu) tahun sebagaimana dimaksud dalam huruf a, Otoritas Jasa Keuangan dapat memperpanjang jangka w aktu BPR dan BPR Syariah dalam penyehatan menjadi paling lama 2 (dua) tahun sesuai dengan Undang -Undang Nomor 4 Tahun 2026 tentang Perubahan atas Undang -Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan; c.",
+      "score": 0.8644492626190186
+     }
+    ]
+   }
+  ]
+ },
+ "3a58830fdf73": {
+  "title": "Apa yang dimaksud dengan CPPT ?",
+  "created": 1797246665.0882578,
+  "updated": 1797246689.7800827,
+  "messages": [
+   {
+    "role": "user",
+    "text": "Apa yang dimaksud dengan CPPT ?"
+   },
+   {
+    "role": "assistant",
+    "text": "Informasi tidak ditemukan dalam dokumen.",
+    "thinking": "Thinking Process:\n1.  **Analyze the Request:** The user is asking for the meaning of \"CPPT\".\n2.  **Analyze the Context:** I need to search the provided texts ([1], [2], [3], [4]) for the term \"CPPT\".\n3.  **Scan Context [1]:**\n    *   Mentions KEPP, Pendamping, PTDH, Mutasi Bersifat Demosi, Tempat Khusus.\n    *   Does not mention CPPT.\n4.  **Scan Context [2]:**\n    *   Mentions Media Penyimpan Data Elektronik, SKP, NDPBM, Bea Masuk.\n    *   Does not mention CPPT.\n5.  **Scan Context [3]:**\n    *   Mentions Kantor Pabean, SKP, Ketentuan Asal Barang, Negara Anggota.\n    *   Does not mention CPPT.\n6.  **Scan Context [4]:**\n    *   Mentions Pelayanan Pengaduan, Pengaduan, Penuntut, Pendamping.\n    *   Does not mention CPPT.\n7.  **Conclusion:** The term \"CPPT\" is not found in the provided context.\n8.  **Formulate the Answer:** State that the information is not found in the document.",
+    "hits": [
+     {
+      "source": "peraturan-polri-no-4-tahun-2026.pdf",
+      "page": 4,
+      "text": "elanggaran KEPP. 28. Pendamping adalah Pegawai Negeri pada Polri yang mendampingi Terduga Pelanggar dalam Pemeriksaan Pendahuluan dan Sidang KKEP. 29. Pemberhentian Tidak Dengan Hormat yang selanjutnya disingkat P TDH adalah pengakhiran masa dinas kepolisian oleh pejabat yang berwenang terhadap Pejabat Polri karena sebab - sebab tertentu. 30. Mutasi Bersifat Demosi adalah Pemindahan anggota dari satu jabatan ke jabatan lain yang tingkatnya lebih rendah. 31. Tempat Khusus adalah tempat dan/atau ruang tertentu yang ditunjuk Kepala Divisi Profesi dan Pengamanan Polri, Kepala Kepolisian Daerah atau Kepala Kepolisian Resor dalam penegakan KEPP.",
+      "score": 0.8172141313552856
+     },
+     {
+      "source": "permenkeu-no-81-tahun-2026.pdf",
+      "page": 5,
+      "text": "- 5 - secara elektronik dengan menggunakan komputer atau perangkat pengolah data elektronik, optikal, atau cara lain yang sejenis. 28. Media Penyimpan Data Elektronik adalah media yang dapat menyimpan Data Elektronik seperti disket, compact disk, flash disk, dan yang sejenisnya. 29. Sistem Komputer Pelayanan yang selanjutnya disingkat SKP adalah sistem komputer yang digunakan oleh Kantor Pabean dalam rangka pengawasan dan pelayanan kepabeanan. 30. Nilai Dasar Penghitungan Bea Masuk yang selanjutnya disingkat NDPBM adalah nilai tukar mata uang yang dipergunakan sebagai dasar penghitungan Bea Masuk. 31. Bea Masuk adalah pungutan negara berdasarkan ketentuan peraturan perundang-undangan di bidang kepabeanan yang dikenakan terhadap barang yang diimpor. 32.",
+      "score": 0.8163543939590454
+     },
+     {
+      "source": "permenkeu-no-84-tahun-2026.pdf",
+      "page": 5,
+      "text": "- 5 - 21. Kantor Pabean adalah kantor dalam lingkungan Direktorat Jenderal Bea dan Cukai tempat dipenuhinya kewajiban pabean sesuai dengan Undang-Undang Kepabeanan. 22. Sistem Komputer Pelayanan yang selanjutnya disingkat SKP adalah sistem komputer yang digunakan oleh Kantor Pabean dalam rangka pengawasan dan pelayanan kepabeanan. 23. Ketentuan Asal Barang (Rules of Origin) yang selanjutnya disebut Ketentuan Asal Barang adalah ketentuan khusus yang ditetapkan berdasarkan Persetujuan Kemitraan Ekonomi Komprehensif Pemerintah Republik Indonesia - Pemerintah Kanada untuk menentukan negara asal barang. 24. Negara Anggota adalah negara yang menandatangani Persetujuan Kemitraan Ekonomi Komprehensif Pemerintah Republik Indonesia - Pemerintah Kanada. 25.",
+      "score": 0.8128153085708618
+     },
+     {
+      "source": "peraturan-polri-no-4-tahun-2026.pdf",
+      "page": 4,
+      "text": "g oleh pelapor kepada Pelayanan Pengaduan pada fungsi Profesi dan Pengaman an tentang dugaan terjadinya Pelanggaran KEPP disertai bukti pendukung. 26. Pengaduan adalah pemberitahuan yang disampaikan oleh pengadu kepada pelayanan pengaduan di lingkungan Polri tentang dugaan terjadinya Pelanggaran KEPP. 27. Penuntut adalah Akreditor yang melaksanakan Pemeriksaan pendahuluan, atau anggota Polri pengemban fungsi Profesi dan Pengamanan yang melaksanakan penuntutan dalam perkara Pelanggaran KEPP. 28. Pendamping adalah Pegawai Negeri pada Polri yang mendampingi Terduga Pelanggar dalam Pemeriksaan Pendahuluan dan Sidang KKEP. 29.",
+      "score": 0.8082467913627625
+     }
+    ]
+   }
+  ]
+ }
+}

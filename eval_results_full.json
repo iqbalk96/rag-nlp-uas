@@ -1,0 +1,305 @@
+{
+  "retrieval": {
+    "hit@1": 0.5384615384615384,
+    "mrr@1": 0.5384615384615384,
+    "hit@2": 0.6923076923076923,
+    "mrr@2": 0.6153846153846154,
+    "hit@4": 0.7692307692307693,
+    "mrr@4": 0.6378205128205128,
+    "hit@8": 0.8461538461538461,
+    "mrr@8": 0.651007326007326,
+    "per_item": [
+      {
+        "id": "q01",
+        "rank": 1,
+        "top1_score": 0.876
+      },
+      {
+        "id": "q02",
+        "rank": 1,
+        "top1_score": 0.88
+      },
+      {
+        "id": "q03",
+        "rank": null,
+        "top1_score": 0.862
+      },
+      {
+        "id": "q04",
+        "rank": 1,
+        "top1_score": 0.886
+      },
+      {
+        "id": "q05",
+        "rank": 2,
+        "top1_score": 0.867
+      },
+      {
+        "id": "q06",
+        "rank": 1,
+        "top1_score": 0.904
+      },
+      {
+        "id": "q07",
+        "rank": 3,
+        "top1_score": 0.868
+      },
+      {
+        "id": "q08",
+        "rank": 1,
+        "top1_score": 0.914
+      },
+      {
+        "id": "q09",
+        "rank": null,
+        "top1_score": 0.86
+      },
+      {
+        "id": "q10",
+        "rank": null,
+        "top1_score": 0.905
+      },
+      {
+        "id": "q11",
+        "rank": null,
+        "top1_score": 0.872
+      },
+      {
+        "id": "q12",
+        "rank": 2,
+        "top1_score": 0.834
+      },
+      {
+        "id": "q13",
+        "rank": 1,
+        "top1_score": 0.912
+      },
+      {
+        "id": "q14",
+        "rank": 1,
+        "top1_score": 0.902
+      },
+      {
+        "id": "q15",
+        "rank": 1,
+        "top1_score": 0.896
+      },
+      {
+        "id": "q16",
+        "rank": 7,
+        "top1_score": 0.877
+      },
+      {
+        "id": "q17",
+        "rank": 2,
+        "top1_score": 0.894
+      },
+      {
+        "id": "q18",
+        "rank": 1,
+        "top1_score": 0.924
+      },
+      {
+        "id": "q19",
+        "rank": 1,
+        "top1_score": 0.926
+      },
+      {
+        "id": "q20",
+        "rank": 5,
+        "top1_score": 0.883
+      },
+      {
+        "id": "q21",
+        "rank": 1,
+        "top1_score": 0.869
+      },
+      {
+        "id": "q22",
+        "rank": 2,
+        "top1_score": 0.873
+      },
+      {
+        "id": "q23",
+        "rank": 1,
+        "top1_score": 0.891
+      },
+      {
+        "id": "q24",
+        "rank": 1,
+        "top1_score": 0.886
+      },
+      {
+        "id": "q25",
+        "rank": 1,
+        "top1_score": 0.899
+      },
+      {
+        "id": "q26",
+        "rank": 4,
+        "top1_score": 0.886
+      }
+    ]
+  },
+  "generation": {
+    "answer_accuracy": 0.7692307692307693,
+    "refusal_accuracy": 1.0,
+    "details": [
+      {
+        "id": "q01",
+        "correct": true,
+        "answer": "Kejaksaan Negeri yang dibentuk dalam Perpres 40 Tahun 2026 adalah:\n1. Kejaksaan Negeri Pangandaran\n2. Kejaksaan Negeri Kabupaten Serang\n3. Kejaksaan Negeri Tana Tidung\n4. Kejaksaan Negeri Kubu Raya\n5. Kejaksaan Negeri Lima Puluh Kota\n6. Kejaksaan Negeri Raja Ampat\n7. Kejaksaan Negeri Pesisir Barat\n\n"
+      },
+      {
+        "id": "q02",
+        "correct": true,
+        "answer": "Sidang KKEP sudah harus menjatuhkan putusan paling lama 30 (tiga puluh) hari kerja [1]."
+      },
+      {
+        "id": "q03",
+        "correct": false,
+        "answer": "Informasi mengenai berapa hari sebelum surat panggilan harus disampaikan kepada terduga pelanggar tidak ditemukan dalam dokumen yang diberikan."
+      },
+      {
+        "id": "q04",
+        "correct": true,
+        "answer": "Paling lama penempatan di Tempat Khusus adalah 20 (dua puluh) hari kalender sejak ditempatkan dalam Tempat Khusus atas pertimbangan Akreditor [1, 2]."
+      },
+      {
+        "id": "q05",
+        "correct": true,
+        "answer": "KKEP Banding adalah komisi yang dibentuk di lingkungan Polri untuk penegakan KEPP pada tingkat Banding [2]. KKEP Peninjauan Kembali (disingkat KKEP PK) adalah komisi yang dibentuk di lingkungan Polri untuk meninjau kembali putusan KKEP atau KKEP Banding yang bersifat final dan mengikat [2]. Selain i"
+      },
+      {
+        "id": "q06",
+        "correct": true,
+        "answer": "Paling lama Bank ditetapkan sebagai Bank dalam penyehatan adalah 2 (dua) tahun, termasuk perpanjangannya."
+      },
+      {
+        "id": "q07",
+        "correct": true,
+        "answer": "Berdasarkan konteks [3], Bank dapat ditetapkan sebagai Bank dalam resolusi jika memenuhi kriteria bahwa jangka waktu sebagaimana dimaksud dalam Pasal 61 belum terlampaui, namun kondisi Bank mengalami pemburukan dan memiliki:\n\n1. rasio kewajiban penyediaan modal minimum Bank kurang dari 8% (delapan p"
+      },
+      {
+        "id": "q08",
+        "correct": true,
+        "answer": "Paling lama BPR atau BPR Syariah ditetapkan dalam penyehatan adalah 2 (dua) tahun, termasuk dengan perpanjangannya [1], [3]."
+      },
+      {
+        "id": "q09",
+        "correct": false,
+        "answer": "Informasi mengenai apa yang dimaksud dengan CPPOB tidak ditemukan dalam dokumen."
+      },
+      {
+        "id": "q10",
+        "correct": false,
+        "answer": "Informasi mengenai apa yang dimaksud dengan Izin Penerapan CPPOB tidak ditemukan dalam dokumen tersebut."
+      },
+      {
+        "id": "q11",
+        "correct": false,
+        "answer": "Dalam peraturan BPOM tentang izin penerapan CPPOB, terdapat beberapa batas waktu (hari/bulan) yang disebutkan, yaitu:\n\n1.  **7 (tujuh) hari kalender:** Jangka waktu bagi Produsen untuk melakukan pembayaran sesuai dengan surat perintah bayar terhitung sejak tanggal diterbitkan surat perintah bayar [1"
+      },
+      {
+        "id": "q12",
+        "correct": false,
+        "answer": "Jumlah anggota Majelis kode etik BPJPH minimal adalah 3 (tiga) orang [2]."
+      },
+      {
+        "id": "q13",
+        "correct": true,
+        "answer": "Collecting Agent harus memberitahukan Keadaan Kahar secara tertulis kepada Ditjen AHU dalam batas waktu paling lambat 14 (empat belas) hari kalender setelah terjadinya Keadaan Kahar [1, 2]."
+      },
+      {
+        "id": "q14",
+        "correct": true,
+        "answer": "Pemohon harus melakukan pembayaran dalam jangka waktu paling lama 7 (tujuh) hari kalender terhitung sejak tanggal transaksi [1]."
+      },
+      {
+        "id": "q15",
+        "correct": true,
+        "answer": "Pidana penjara paling lama bagi yang dengan sengaja dan tanpa hak mendistribusikan, mentransmisikan, dan/atau membuat dapat diaksesnya Informasi Elektronik dan/atau Dokumen Elektronik yang memiliki muatan perjudian adalah 10 (sepuluh) tahun [1]."
+      },
+      {
+        "id": "q16",
+        "correct": false,
+        "answer": "Informasi mengenai pidana penjara paling lama untuk muatan elektronik yang melanggar kesusilaan tidak ditemukan dalam dokumen yang diberikan."
+      },
+      {
+        "id": "q17",
+        "correct": true,
+        "answer": "Komite Pengembangan Kewirausahaan Nasional mempunyai tugas melaksanakan Pengembangan Kewirausahaan Nasional secara terencana dan terpadu [1]. Selain itu, Komite Pengembangan Kewirausahaan Nasional adalah wadah koordinasi, sinergi, dan sinkronisasi Pengembangan Kewirausahaan Nasional [2]."
+      },
+      {
+        "id": "q18",
+        "correct": true,
+        "answer": "Tujuan Pengembangan Kewirausahaan Nasional adalah untuk:\na. meningkatkan kapasitas Wirausaha dan skala usaha;\nb. menumbuhkembangkan Wirausaha yang berorientasi pada nilai tambah dan mampu memanfaatkan teknologi;\nc. memperkuat Ekosistem Kewirausahaan;\nd. lapangan kerja yang berkualitas;\ne. mempercepa"
+      },
+      {
+        "id": "q19",
+        "correct": true,
+        "answer": "Importir berstatus AEO atau MITA Kepabeanan dapat menyampaikan Dokumen Pelengkap Pabean setelah pengajuan PIB dengan batas waktu paling lambat pada setiap akhir bulan setelah bulan pendaftaran PIB [1]."
+      },
+      {
+        "id": "q20",
+        "correct": true,
+        "answer": "Informasi mengenai apa yang dimaksud dengan Surat Tagihan PNBP tidak ditemukan dalam dokumen yang diberikan."
+      },
+      {
+        "id": "q21",
+        "correct": true,
+        "answer": "Tarif PNBP untuk pengesahan akta pendirian koperasi adalah sebesar Rp0,00 (nol rupiah) [1]."
+      },
+      {
+        "id": "q22",
+        "correct": true,
+        "answer": "Informasi tidak ditemukan dalam dokumen."
+      },
+      {
+        "id": "q23",
+        "correct": true,
+        "answer": "Ketua pengarah tim koordinasi Rindekraf adalah Menteri Koordinator Bidang Pemberdayaan Masyarakat [1]."
+      },
+      {
+        "id": "q24",
+        "correct": true,
+        "answer": "Notaris Pengganti adalah seorang yang untuk sementara diangkat sebagai Notaris untuk menggantikan Notaris yang sedang cuti, sakit, atau untuk sementara berhalangan menjalankan jabatannya sebagai Notaris [1, 3]."
+      },
+      {
+        "id": "q25",
+        "correct": true,
+        "answer": "Pejabat Sementara Notaris adalah seorang yang untuk sementara menjabat sebagai Notaris untuk menjalankan jabatan dari Notaris yang meninggal dunia [1]."
+      },
+      {
+        "id": "q26",
+        "correct": true,
+        "answer": "Protokol Notaris adalah kumpulan dokumen yang merupakan arsip negara yang harus disimpan dan dipelihara oleh Notaris sesuai dengan ketentuan peraturan perundang-undangan [4]."
+      },
+      {
+        "id": "oos1",
+        "refused": true,
+        "answer": "Informasi tidak ditemukan dalam dokumen."
+      },
+      {
+        "id": "oos2",
+        "refused": true,
+        "answer": "Informasi tidak ditemukan dalam dokumen."
+      },
+      {
+        "id": "oos3",
+        "refused": true,
+        "answer": "Informasi tidak ditemukan dalam dokumen."
+      },
+      {
+        "id": "oos4",
+        "refused": true,
+        "answer": "Informasi tidak ditemukan dalam dokumen."
+      },
+      {
+        "id": "oos5",
+        "refused": true,
+        "answer": "Informasi mengenai cara kerja mesin jet pesawat tidak ditemukan dalam dokumen tersebut."
+      }
+    ]
+  }
+}
