@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infografis Tanya Pasal</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif}
+</style>
+<style>body{background:#F6F4EE} body>div{margin:0 auto;max-width:960px}</style>
+</head>
+<body>
+<div style="width:960px;box-sizing:border-box;background:#F6F4EE;color:#1B2430;padding:56px;display:flex;flex-direction:column;gap:48px;font-family:Inter,system-ui,sans-serif">
+
+<!-- Header -->
+<div style="display:flex;flex-direction:column;gap:16px">
+<div style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:#0F6B6B;font-weight:600">Proyek UAS · Natural Language Processing</div>
+<h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:76px;line-height:1;font-weight:700;color:#1B2430">Tanya Pasal</h1>
+<p style="margin:0;font-size:22px;line-height:1.45;color:#3F4A57;max-width:720px">Tanya-jawab peraturan perundang-undangan RI dengan RAG. Setiap jawaban menyebut sumbernya (file dan halaman), dan sistem menolak menjawab bila informasinya tidak ada.</p>
+</div>
+
+<!-- Stats -->
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px">
+<div style="background:#0F6B6B;color:#FFFFFF;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:6px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:52px;font-weight:700;line-height:1">16</div>
+<div style="font-size:15px;line-height:1.35">dokumen peraturan (PDF)</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:6px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:52px;font-weight:700;line-height:1;color:#0F6B6B">4.206</div>
+<div style="font-size:15px;line-height:1.35;color:#3F4A57">chunk teks dalam indeks</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:6px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:52px;font-weight:700;line-height:1;color:#0F6B6B">31</div>
+<div style="font-size:15px;line-height:1.35;color:#3F4A57">pertanyaan uji (26 + 5 di luar dokumen)</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:6px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:52px;font-weight:700;line-height:1;color:#0F6B6B">100%</div>
+<div style="font-size:15px;line-height:1.35;color:#3F4A57">penolakan benar untuk pertanyaan di luar dokumen</div>
+</div>
+</div>
+
+<!-- Pipeline -->
+<div style="display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700">Bagaimana sistem bekerja</h2>
+<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px">
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;color:#B45309">1</div>
+<div style="font-weight:600;font-size:16px">Baca PDF</div>
+<div style="font-size:13.5px;line-height:1.4;color:#4A5563">Teks diekstrak dengan pypdf, per halaman.</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;color:#B45309">2</div>
+<div style="font-weight:600;font-size:16px">Potong chunk</div>
+<div style="font-size:13.5px;line-height:1.4;color:#4A5563">Per kalimat, 800 karakter, overlap 150.</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;color:#B45309">3</div>
+<div style="font-weight:600;font-size:16px">Embedding</div>
+<div style="font-size:13.5px;line-height:1.4;color:#4A5563">multilingual-e5-small, 384 dimensi.</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;color:#B45309">4</div>
+<div style="font-weight:600;font-size:16px">Cari di ChromaDB</div>
+<div style="font-size:13.5px;line-height:1.4;color:#4A5563">Top-k (default 4) berdasarkan cosine.</div>
+</div>
+<div style="background:#0F6B6B;color:#FFFFFF;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px">
+<div style="font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700">5</div>
+<div style="font-weight:600;font-size:16px">Jawab + sitasi</div>
+<div style="font-size:13.5px;line-height:1.4">SEA-LION lewat Ollama, jawaban bertanda [n].</div>
+</div>
+</div>
+<div style="font-size:14px;color:#4A5563;line-height:1.5">Prompt memaksa model menjawab hanya dari konteks. Bila jawabannya tidak ada, model harus menyatakan informasi tidak ditemukan.</div>
+</div>
+
+<!-- Retrieval -->
+<div style="display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700">Retrieval: seberapa sering chunk yang benar ditemukan</h2>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;align-items:center;gap:16px">
+<div style="width:96px;font-size:15px;font-weight:600">k = 1</div>
+<div style="flex:1;min-width:0;background:#ECE8DC;border-radius:8px;height:32px"><div style="width:53.8%;height:32px;background:#0F6B6B;border-radius:8px"></div></div>
+<div style="width:130px;font-size:15px;text-align:right"><b>53,8%</b> · MRR 0,538</div>
+</div>
+<div style="display:flex;align-items:center;gap:16px">
+<div style="width:96px;font-size:15px;font-weight:600">k = 2</div>
+<div style="flex:1;min-width:0;background:#ECE8DC;border-radius:8px;height:32px"><div style="width:69.2%;height:32px;background:#0F6B6B;border-radius:8px"></div></div>
+<div style="width:130px;font-size:15px;text-align:right"><b>69,2%</b> · MRR 0,615</div>
+</div>
+<div style="display:flex;align-items:center;gap:16px">
+<div style="width:96px;font-size:15px;font-weight:600">k = 4 <span style="font-weight:400;color:#B45309">default</span></div>
+<div style="flex:1;min-width:0;background:#ECE8DC;border-radius:8px;height:32px"><div style="width:76.9%;height:32px;background:#B45309;border-radius:8px"></div></div>
+<div style="width:130px;font-size:15px;text-align:right"><b>76,9%</b> · MRR 0,638</div>
+</div>
+<div style="display:flex;align-items:center;gap:16px">
+<div style="width:96px;font-size:15px;font-weight:600">k = 8</div>
+<div style="flex:1;min-width:0;background:#ECE8DC;border-radius:8px;height:32px"><div style="width:84.6%;height:32px;background:#0F6B6B;border-radius:8px"></div></div>
+<div style="width:130px;font-size:15px;text-align:right"><b>84,6%</b> · MRR 0,651</div>
+</div>
+<div style="font-size:13.5px;color:#4A5563;line-height:1.5">Hit-rate = pertanyaan yang chunk relevannya masuk top-k, dari 26 pertanyaan. Menaikkan k dari 4 ke 8 menambah 7,7 poin.</div>
+</div>
+</div>
+
+<!-- Generation -->
+<div style="display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700">Jawaban LLM (k = 4)</h2>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:14px;color:#4A5563">Akurasi, skor otomatis</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:48px;font-weight:700;line-height:1">76,9%</div>
+<div style="font-size:14px;color:#4A5563">20 dari 26. Batas atas.</div>
+</div>
+<div style="background:#B45309;color:#FFFFFF;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:14px">Akurasi setelah koreksi manual</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:48px;font-weight:700;line-height:1">69,2%</div>
+<div style="font-size:14px;line-height:1.4">18 dari 26. Dua penolakan salah terhitung benar.</div>
+</div>
+<div style="background:#0F6B6B;color:#FFFFFF;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:14px">Penolakan di luar dokumen</div>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:48px;font-weight:700;line-height:1">100%</div>
+<div style="font-size:14px">5 dari 5.</div>
+</div>
+</div>
+<div style="font-size:14px;color:#4A5563;line-height:1.5;max-width:780px">Koreksi: pada q20 dan q22 model menjawab "tidak ditemukan", tetapi kata kunci "tagihan" dan "tidak" ikut cocok di kalimat penolakan itu.</div>
+</div>
+
+<!-- Failures -->
+<div style="display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700">Di mana sistem gagal</h2>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px">
+<div style="font-weight:600;font-size:18px">Pertanyaan definisi</div>
+<div style="font-size:15px;line-height:1.5;color:#3F4A57">"Apa yang dimaksud dengan CPPOB?" tidak menemukan chunk definisinya di top-8. Chunk lain yang menyebut istilah sama berulang kali lebih mirip secara vektor.</div>
+<div style="font-size:13px;color:#4A5563">q09, q10, q11</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px">
+<div style="font-weight:600;font-size:18px">Frasa angka yang spesifik</div>
+<div style="font-size:15px;line-height:1.5;color:#3F4A57">"3 hari kalender sebelum" pada surat panggilan Polri tidak terambil. Model menjawab tidak ditemukan.</div>
+<div style="font-size:13px;color:#4A5563">q03</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #DDD8CB;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px">
+<div style="font-weight:600;font-size:18px">Chunk ketemu, tapi terlalu jauh</div>
+<div style="font-size:15px;line-height:1.5;color:#3F4A57">Chunk relevan ada di peringkat 5 dan 7, di luar top-4 yang dikirim ke model.</div>
+<div style="font-size:13px;color:#4A5563">q16 (peringkat 7), q20 (peringkat 5)</div>
+</div>
+<div style="background:#0F6B6B;color:#FFFFFF;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px">
+<div style="font-weight:600;font-size:18px">Pola yang baik</div>
+<div style="font-size:15px;line-height:1.5">Saat retrieval gagal, model hampir selalu menolak menjawab, bukan mengarang. Itu perilaku yang diinginkan untuk dokumen hukum.</div>
+</div>
+</div>
+</div>
+
+<!-- Recommendations -->
+<div style="display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700">Saran pengembangan</h2>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+<div style="border-top:4px solid #0F6B6B;padding-top:14px;display:flex;flex-direction:column;gap:6px">
+<div style="font-weight:600;font-size:17px">Hybrid search</div>
+<div style="font-size:14.5px;line-height:1.5;color:#3F4A57">BM25 + vektor untuk istilah dan frasa persis.</div>
+</div>
+<div style="border-top:4px solid #0F6B6B;padding-top:14px;display:flex;flex-direction:column;gap:6px">
+<div style="font-weight:600;font-size:17px">Re-ranker</div>
+<div style="font-size:14.5px;line-height:1.5;color:#3F4A57">Cross-encoder menyusun ulang 20 kandidat teratas.</div>
+</div>
+<div style="border-top:4px solid #0F6B6B;padding-top:14px;display:flex;flex-direction:column;gap:6px">
+<div style="font-weight:600;font-size:17px">Chunk per pasal</div>
+<div style="font-size:14.5px;line-height:1.5;color:#3F4A57">Pasal dan ayat tidak terpecah; definisi jadi chunk tersendiri.</div>
+</div>
+<div style="border-top:4px solid #B45309;padding-top:14px;display:flex;flex-direction:column;gap:6px">
+<div style="font-weight:600;font-size:17px">Embedding lebih besar</div>
+<div style="font-size:14.5px;line-height:1.5;color:#3F4A57">multilingual-e5-base atau large.</div>
+</div>
+<div style="border-top:4px solid #B45309;padding-top:14px;display:flex;flex-direction:column;gap:6px">
+<div style="font-weight:600;font-size:17px">Top-k default 8</div>
+<div style="font-size:14.5px;line-height:1.5;color:#3F4A57">Hit-rate naik 7,7 poin, konteks LLM lebih panjang.</div>
+</div>
+<div style="border-top:4px solid #B45309;padding-top:14px;display:flex;flex-direction:column;gap:6px">
+<div style="font-weight:600;font-size:17px">Penilaian lebih baik</div>
+<div style="font-size:14.5px;line-height:1.5;color:#3F4A57">LLM-as-judge atau manual, dengan set uji lebih besar.</div>
+</div>
+</div>
+</div>
+
+<!-- Footer -->
+<div style="border-top:1px solid #DDD8CB;padding-top:20px;display:flex;flex-direction:column;gap:6px;font-size:13.5px;line-height:1.5;color:#4A5563">
+<div>Keterbatasan: set uji kecil (satu pertanyaan = 3,8 poin), penilaian berbasis kata kunci, PDF pindai tanpa OCR tidak terbaca.</div>
+<div>Jawaban bukan nasihat hukum; verifikasi ke naskah resmi di peraturan.go.id. Sumber angka: eval_results_full.json dan LAPORAN.md.</div>
+</div>
+
+</div>
+</body>
+</html>

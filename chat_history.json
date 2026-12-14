@@ -40,5 +40,89 @@
     ]
    }
   ]
+ },
+ "d59a35720ed9": {
+  "title": "Pengembangan Kewirausahaan Nasional itu…",
+  "created": 1797249035.6676493,
+  "updated": 1797249090.8054047,
+  "messages": [
+   {
+    "role": "user",
+    "text": "Pengembangan Kewirausahaan Nasional itu untuk apa ?"
+   },
+   {
+    "role": "assistant",
+    "text": "Pengembangan Kewirausahaan Nasional bertujuan untuk:\na. meningkatkan kapasitas Wirausaha dan skala usaha;\nb. menumbuhkembangkan Wirausaha yang berorientasi pada nilai tambah dan mampu memanfaatkan teknologi;\nd. memperkuat Ekosistem Kewirausahaan;\nlapangan kerja yang berkualitas;\nmempercepat pencapaian target peningkatan rasio Kewirausahaan; dan\ng. memperkuat masyarakat nasional melalui pemberdayaan [1]",
+    "thinking": "Thinking Process:\n1.  **Analyze the Request:** The user is asking \"Pengembangan Kewirausahaan Nasional itu untuk apa?\" (What is the purpose of National Entrepreneurship Development?).\n2.  **Analyze the Context:** I need to search the provided text (Source [1], [2], [3], [4]) for the purpose or goals of \"Pengembangan Kewirausahaan Nasional\" (National Entrepreneurship Development).\n3.  **Scan the Context for Keywords:**\n    *   [1]: \"Pengembangan Pasal 3 Pengembangan Kewirausahaan Nasional bertujuan untuk: a. meningkatkan kapasitas Wirausaha dan skala usaha; b. menumbuhkembangkan Wirausaha yang berorientasi pada nilai tambah dan mampu memanfaatkan teknologi; kebljakan dan program Pengembangan Kewirausahaan Nasional yang diselenggarakan oleh kementerian/lembaga, Pemerintah Daerah, dan Pemangku Kepentingan; d. memperkuat Ekosistem Kewirausahaan; lapangan kerja yang berkualitas; mempercepat pencapaian target peningkatan rasio Kewirausahaan; dan g. memperkuat masyarakat. nasional melalui pemberdayaan\"\n    *   [2]: Mentions it is based on the Document and Action Plan.\n    *   [3]: Mentions it is used as a guide for ministries/agencies and local governments.\n    *   [4]: Defines \"Pengembangan Kewirausahaan Nasional\" as \"upaya dalam bentuk kebijakan dan program untuk mengembangkan Kewirausahaan yang terintegrasi secara nasional.\"\n4.  **Synthesize the Answer:** Extract the purposes listed in [1].\n    *   a. meningkatkan kapasitas Wirausaha dan skala usaha (increase entrepreneur capacity and scale of business).\n    *   b. menumbuhkembangkan Wirausaha yang berorientasi pada nilai tambah dan mampu memanfaatkan teknologi (develop entrepreneurs oriented towards added value and capable of utilizing technology).\n    *   d. memperkuat Ekosistem Kewirausahaan (strengthen the Entrepreneurship Ecosystem).\n    *   lapangan kerja yang berkualitas (quality employment).\n    *   mempercepat pencapaian target peningkatan rasio Kewirausahaan (accelerate the achievement of targets for increasing the entrepreneurship ratio).\n    *   g. memperkuat masyarakat nasional melalui pemberdayaan (strengthen the national community through empowerment).\n5.  **Final Review:** Ensure the answer strictly adheres to the provided context and is in Indonesian. (The synthesis matches the text).",
+    "hits": [
+     {
+      "source": "perpres-no-38-tahun-2026.pdf",
+      "page": 4,
+      "text": "irausahaan Nasional. Pengembangan Pasal 3 Pengembangan Kewirausahaan Nasional bertujuan untuk: a. meningkatkan kapasitas Wirausaha dan skala usaha; b. menumbuhkembangkan Wirausaha yang berorientasi pada nilai tambah dan mampu memanfaatkan teknologi; kebljakan dan program Pengembangan Kewirausahaan Nasional yang diselenggarakan oleh kementerian/lembaga, Pemerintah Daerah, dan Pemangku Kepentingan; d. memperkuat Ekosistem Kewirausahaan; lapangan kerja yang berkualitas; mempercepat pencapaian target peningkatan rasio Kewirausahaan; dan g. memperkuat masyarakat. nasional melalui pemberdayaan c e f. BABIII ... SK No258647A",
+      "score": 0.9219948053359985
+     },
+     {
+      "source": "perpres-no-38-tahun-2026.pdf",
+      "page": 9,
+      "text": "Pengembangan Kewirausahaan Nasional berpedoman pada Dokumen Pengembangan Kewirausahaan Nasional dan Rencana Aksi Pengembangan Kewirausahaan Nasional. (2) Pemerintah Daerah melaksanakan Pengembangan Kewirausahaan Nasional berpedoman pada Dokumen Pengembangan Kewirausahaan Nasional dan Rencana Aksi Pengembangan Kewirausahaan Daerah. (3)Pemangku Kepentingan melalsanalan Pengembangan Kewirausahaan Nasional berpedoman pada Dokumen Pengembangan Kewirausahaan Nasional. Bagian . . . SK No258642A",
+      "score": 0.9049391150474548
+     },
+     {
+      "source": "perpres-no-38-tahun-2026.pdf",
+      "page": 5,
+      "text": "ng dalam Rencana Pembangunan Jangka Menengah Nasional. (3)Pengembangan Kewirausahaan Nasional sebagaimana dimaksud pada ayat (1) digunakan sebagai: a. pedoman bagi kementerian/lembaga dalam menetapkan kebijakan sektoral terkait dengan pengembangan Kewirausahaan dan peningkatan rasio Kewirausahaan nasional yang dituangkan dalam dokumen rencana strategis masing-masing kementerian/ lembaga. b. pedoman bagi Pemerintah Daerah dalam menetapkan kebijakan daerah yang terkait dengan pengembangan Kewirausahaan dan peningkatan rasio Kewirausahaan daerah yang dituangkan dalam dokumen perencanaan pembangunan daerah dan dokumen perenczlnaan perangkat daerah. c.",
+      "score": 0.901512861251831
+     },
+     {
+      "source": "perpres-no-38-tahun-2026.pdf",
+      "page": 3,
+      "text": "REPUBUK INDONESIA -3- 7. Sistem Informasi Kewirausahaan Nasional adalah sistem informasi Kewirausahaan yang merupakan bagian dari Satu Data Usaha Mikro, Kecil, dan Menengah yang mengintegrasikan berbagai program pengembangan Kewirausahaan. 8. Ekosistem Kewirausahaan adalah interaksi semua sistem yang pengembangan dan pembangunan Kewirausahaan dengan per€rn kementerian/lembaga, Pemerintah Daerah, dan Pemangku Kepentingan. 9. Pengembangan Kewirausahaan Nasional adalah upaya dalam bentuk kebijakan dan program untuk mengembangkan Kewirausahaan yang terintegrasi secara nasional. 10. Dokumen Pengembangan Kewirausahaan Nasional adalah dokumen yang memuat uraian pedoman umum Pengembangan Kewirausahaan Nasional sesuai dengan target Rencana Pembangunan Jangka Panjang Nasional Tahun 2025-2045. 11.",
+      "score": 0.8993145823478699
+     }
+    ]
+   }
+  ]
+ },
+ "46cfa0691617": {
+  "title": "Pangandaran, Kabupaten Serang, Tana Tid…",
+  "created": 1797249169.1056156,
+  "updated": 1797249200.6236374,
+  "messages": [
+   {
+    "role": "user",
+    "text": "Pangandaran, Kabupaten Serang, Tana Tidung, Kubu Raya, Lima Puluh Kota, Raja Ampat, Pesisir Barat adalah kejaksaan negeri yang dibentuk dalam peraturan apa ?"
+   },
+   {
+    "role": "assistant",
+    "text": "Kejaksaan Negeri Pangandaran, Kabupaten Serang, Tana Tidung, Kubu Raya, Lima Puluh Kota, Raja Ampat, dan Pesisir Barat dibentuk dalam Peraturan Presiden Nomor 40 Tahun 2026 [1].",
+    "thinking": "Thinking Process:\n1.  **Analyze the Request:** The user wants to know the regulation under which the Kejaksaan Negeri (KN) Pangandaran, Kabupaten Serang, Tana Tidung, Kubu Raya, Lima Puluh Kota, Raja Ampat, and Pesisir Barat were formed.\n2.  **Examine the Context:** I need to search the provided text for information about the formation of these specific Kejaksaan Negeri.\n3.  **Scan Context [1]:**\n    *   Mentions: \"Pasal 1 (1) Dengan Peraturan Presiden ini dibentuk: a. Kejaksaan Negeri Pangandaran; b. Kejaksaan Negeri Kabupaten Serang; c. Kejaksaan Negeri Tana Tidung; d. Kejaksaan Negeri Kubu Raya; e. Kejaksaan Negeri Lima Puluh Kota; f. Kejaksaan Negeri Raja Ampat; dan g. Kejaksaan Negeri Pesisir Barat.\"\n    *   The source is explicitly named: \"(perpres-no-40-tahun-2026.pdf, hal. 3)\".\n4.  **Scan Context [2], [3], [4]:** These sections discuss funding, location, and operational procedures, referencing the same regulation (perpres-no-40-tahun-2026.pdf).\n5.  **Synthesize the Answer:** The formation of these Kejaksaan Negeri is based on the Peraturan Presiden (Perpres) No. 40 Tahun 2026.\n6.  **Format the Output:** State the answer and cite the source.",
+    "hits": [
+     {
+      "source": "perpres-no-40-tahun-2026.pdf",
+      "page": 3,
+      "text": "NEGERI TANA TIDUNG, KEJAKSAAN NEGERI KUBU RAYA, KE.IAKSAAN NEGERI LIMA PULUH KOTA, KE.IAKSAAN NEGERI RA\"IAAMPAT, DAN KE\"IAKSAAN NEGERI PESISIR BARAT. Pasal 1 (1) Dengan Peraturan Presiden ini dibentuk: a. Kejaksaan Negeri Pangandaran; b. Kejaksaan Negeri Kabupaten Serang; c. Kejaksaan Negeri Tana Tidung; d. Kejaksaan Negeri Kubu Raya; e. Kejaksaan Negeri Lima Puluh Kota; f. Kejaksaan Negeri Raja Ampat; dan g. Kejaksaan Negeri Pesisir Barat. (2) Kejaksaan Negeri Pangandaran sebagaimana dimaksud pada ayat (1) huruf a berkedudukan di Parigi. (3) Kejaksaan Negeri Kabupaten Serang sebagaimana dimaksud pada ayat (1) huruf b berkedudukan di Ciruas. (4) Kejaksaan Negeri Tana Tidung sebagaimana dimaksud pada ayat (l) huruf c berkedudukan di Tideng Pale.",
+      "score": 0.9375647306442261
+     },
+     {
+      "source": "perpres-no-40-tahun-2026.pdf",
+      "page": 4,
+      "text": "an lahan untuk pendirian gedung Kejaksaan Negeri sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Pasal 5 Pendanaan yang diperlukan dalam rangka pembentukan, pembinaan, dan pelaksanaan tugas, fungsi, dan wewenang Kejaksaan Negeri Pangandaran, Kejaksaan Negeri Kabupaten Serang, Kejaksaan Negeri Tana Tidung, Kejaksaan Negeri Kubu Raya, Kejaksaan Negeri Lima Puluh Kota, Kejaksaan Negeri Raja Ampat, dan Kejaksaan Negeri Pesisir Barat bersumber dari anggaran Kejaksaan Republik Indonesia. SK No293459A Pasal 6. . .",
+      "score": 0.9323121309280396
+     },
+     {
+      "source": "perpres-no-40-tahun-2026.pdf",
+      "page": 4,
+      "text": "t (1) huruf g berkedudukan di Krui. Pasal 2 Pengoperasian Kejaksaan Negeri yang dibentuk sebagaimana dimaksud dalam Pasal 1 dilakukan secara bertahap. Pasal 3 T\\rgas, fungsi, wewenang, susunan organisasi, dan tata kerja serta pengoperasian Kejaksaan Negeri Pangandaran, Kejaksaan Negeri Kabupaten Serang, Kejaksaan Negeri Tana Tidung, Kejaksaan Negeri Kubu Raya, Kejaksaan Negeri Lima Puluh Kota, Kejaksaan Negeri Raja Ampat, dan Kejaksaan Negeri Pesisir Barat ditetapkan oleh Jaksa Agung setelah mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara.",
+      "score": 0.927734375
+     },
+     {
+      "source": "perpres-no-40-tahun-2026.pdf",
+      "page": 4,
+      "text": "sisir Barat ditetapkan oleh Jaksa Agung setelah mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara. Pasal 4 (l) Dengan terbentukrrya Kejaksaan Negeri sebagaimana dimaksud dalam Pasal 1, Femerintah Daerah I(abupa.ten Pangandaran, Kabupaten Serang, Kabupaten Tana Tidung, Kabupaten Kubu Raya, Kabupaten Lima Puluh Kota, Kabupaten Raja Ampat, dan Kabupaten Pesisir Barat dapat menyediakan lahan sesuai kebutuhan. (2) Penyediaan lahan untuk pendirian gedung Kejaksaan Negeri sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "score": 0.9259625673294067
+     }
+    ]
+   }
+  ]
  }
 }

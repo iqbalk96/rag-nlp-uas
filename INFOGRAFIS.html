@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infografis Teknis Tanya Pasal: dari PDF sampai Jawaban</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F6F4EE;color:#1B2430;font-family:Inter,system-ui,sans-serif}
+.page{max-width:960px;margin:0 auto;padding:56px 40px;display:flex;flex-direction:column;gap:44px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0}
+h1{font-size:64px;line-height:1.02}
+h2{font-size:30px}
+p{margin:0}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#0F6B6B;font-weight:600}
+.lead{font-size:20px;line-height:1.5;color:#3F4A57;max-width:760px}
+.muted{color:#4A5563}
+.card{background:#fff;border:1px solid #DDD8CB;border-radius:16px;padding:22px}
+.teal{background:#0F6B6B;color:#fff;border-color:#0F6B6B}
+.amber{background:#B45309;color:#fff;border-color:#B45309}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px}
+.sec{display:flex;flex-direction:column;gap:18px}
+.phase{display:flex;align-items:center;gap:14px}
+.badge{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:14px;background:#1B2430;color:#fff;border-radius:999px;padding:6px 14px;white-space:nowrap}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start}
+.num{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:38px;line-height:1;color:#B45309}
+.step h3{font-size:20px;margin-bottom:6px}
+.step .txt{font-size:15px;line-height:1.55;color:#3F4A57}
+.fn{display:inline-block;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:12.5px;background:#ECE8DC;color:#1B2430;border-radius:6px;padding:3px 8px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #DDD8CB;vertical-align:top}
+th{font-weight:600;color:#4A5563;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
+.chunks{display:flex;flex-direction:column;gap:6px}
+.ch{border-radius:8px;padding:10px 12px;font-size:13px;line-height:1.4}
+.ch.a{background:#CFE6E3}
+.ch.b{background:#F3DDC6;margin-left:48px}
+.ov{background:#B45309;color:#fff;border-radius:4px;padding:1px 5px;font-weight:600}
+pre{margin:0;white-space:pre-wrap;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.55;background:#1B2430;color:#F6F4EE;border-radius:12px;padding:18px}
+.pipe{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;font-weight:500}
+.pipe span.n{background:#fff;border:1px solid #DDD8CB;border-radius:10px;padding:8px 12px}
+.pipe span.ar{color:#B45309;font-weight:700}
+@media (max-width:720px){h1{font-size:44px}.grid2,.grid3{grid-template-columns:1fr}.page{padding:32px 20px}.ch.b{margin-left:16px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="sec">
+<div class="eyebrow">Sisi teknis · Tanya Pasal</div>
+<h1>Dari PDF sampai jawaban bersitasi</h1>
+<p class="lead">Alur teknis RAG dengan ChromaDB, dari pembacaan dokumen, pembuatan vektor, sampai model menjawab dan dievaluasi.</p>
+</header>
+
+<!-- Ide dasar -->
+<section class="sec">
+<div class="grid2">
+<div class="card">
+<div class="eyebrow" style="color:#B45309">Masalah</div>
+<h3 style="font-size:22px;margin:6px 0 8px">LLM tidak hafal 16 peraturan</h3>
+<p class="muted" style="font-size:15px;line-height:1.55">Model kecil seperti SEA-LION yang ditanya langsung bisa mengarang pasal atau angka. Untuk dokumen hukum, itu berbahaya.</p>
+</div>
+<div class="card teal">
+<div class="eyebrow" style="color:#CFE6E3">Solusi: RAG</div>
+<h3 style="font-size:22px;margin:6px 0 8px">Cari dulu, baru jawab</h3>
+<p style="font-size:15px;line-height:1.55">Ambil potongan dokumen yang relevan, lalu minta model menjawab hanya dari potongan itu dan menyebut sumbernya.</p>
+</div>
+</div>
+<div class="pipe">
+<span class="n">PDF</span><span class="ar">→</span><span class="n">Chunk</span><span class="ar">→</span><span class="n">Vektor</span><span class="ar">→</span><span class="n">ChromaDB</span><span class="ar">→</span><span class="n">Top-k</span><span class="ar">→</span><span class="n">Prompt</span><span class="ar">→</span><span class="n">LLM</span><span class="ar">→</span><span class="n">Jawaban [n]</span>
+</div>
+</section>
+
+<!-- FASE 1 -->
+<section class="sec">
+<div class="phase"><span class="badge">FASE 1</span><h2>Membangun indeks</h2></div>
+<p class="muted" style="font-size:15px">Dijalankan sekali: <span class="mono">python rag.py index</span>. Sekitar 16 menit di CPU.</p>
+
+<div class="card step">
+<div class="num">1</div>
+<div>
+<h3>Load dokumen</h3>
+<p class="txt">Setiap PDF dibaca per halaman dengan <b>pypdf</b>. Hasilnya tuple <span class="mono">(nama_file, halaman, teks)</span>. Nomor halaman disimpan sekarang supaya sitasi bisa dibuat nanti.</p>
+<span class="fn">rag.py · load_documents</span>
+</div>
+</div>
+
+<div class="card step">
+<div class="num">2</div>
+<div>
+<h3>Chunking: potong per kalimat</h3>
+<p class="txt">Teks dipecah per kalimat, digabung sampai sekitar <b>800 karakter</b>. Chunk berikutnya diawali <b>150 karakter</b> terakhir chunk sebelumnya (overlap) agar konteks di batas tidak hilang. Chunk di bawah 40 karakter dibuang. Hasilnya <b>4.206 chunk</b>.</p>
+<div class="chunks" style="margin-top:12px">
+<div class="ch a"><b>Chunk 1</b> · …kalimat A. Kalimat B. Kalimat C. <span class="ov">Kalimat D (150 kar. terakhir)</span></div>
+<div class="ch b"><b>Chunk 2</b> · <span class="ov">Kalimat D (overlap)</span> Kalimat E. Kalimat F. Kalimat G…</div>
+</div>
+<span class="fn">rag.py · chunk_text, build_chunks</span>
+</div>
+</div>
+
+<div class="card step">
+<div class="num">3</div>
+<div>
+<h3>Embedding: teks jadi 384 angka</h3>
+<p class="txt">Model <b>multilingual-e5-small</b> mengubah tiap chunk jadi vektor 384 dimensi. Teks yang maknanya mirip menghasilkan vektor yang berdekatan, termasuk untuk Bahasa Indonesia.</p>
+<div class="grid2" style="margin-top:12px">
+<div class="card" style="padding:14px;background:#F6F4EE"><div class="mono" style="color:#B45309">"passage: " + teks</div><div class="muted" style="font-size:13px;margin-top:4px">prefiks wajib e5 untuk dokumen</div></div>
+<div class="card" style="padding:14px;background:#F6F4EE"><div class="mono" style="color:#B45309">"query: " + pertanyaan</div><div class="muted" style="font-size:13px;margin-top:4px">prefiks wajib e5 untuk pertanyaan</div></div>
+</div>
+<p class="txt" style="margin-top:10px">Vektor dinormalisasi, sehingga jarak cosine setara dengan dot product.</p>
+<span class="fn">rag.py · embed</span>
+</div>
+</div>
+
+<div class="card step">
+<div class="num">4</div>
+<div>
+<h3>Simpan ke ChromaDB</h3>
+<p class="txt">Koleksi <span class="mono">dokumen</span> dibuat dengan <span class="mono">hnsw:space = cosine</span>. Data masuk per batch 128. Satu entri menyimpan empat hal sekaligus:</p>
+<table style="margin-top:10px">
+<tr><th>Field</th><th>Isi</th></tr>
+<tr><td class="mono">ids</td><td>c0, c1, c2, …</td></tr>
+<tr><td class="mono">embeddings</td><td>vektor 384 dimensi</td></tr>
+<tr><td class="mono">documents</td><td>teks chunk asli</td></tr>
+<tr><td class="mono">metadatas</td><td>{source: nama_file, page: halaman}</td></tr>
+</table>
+<p class="txt" style="margin-top:10px">Chroma membangun indeks <b>HNSW</b>, yaitu graf tetangga terdekat yang menemukan kandidat mirip tanpa membandingkan ke semua 4.206 vektor. Indeks tersimpan di <span class="mono">index/chroma</span>, jadi tidak dihitung ulang saat aplikasi dijalankan lagi.</p>
+<span class="fn">rag.py · get_collection, build_index</span>
+</div>
+</div>
+</section>
+
+<!-- FASE 2 -->
+<section class="sec">
+<div class="phase"><span class="badge" style="background:#0F6B6B">FASE 2</span><h2>Menjawab pertanyaan</h2></div>
+<p class="muted" style="font-size:15px">Dijalankan setiap pertanyaan, lewat UI Streamlit atau terminal.</p>
+
+<div class="card step">
+<div class="num">5</div>
+<div>
+<h3>Retrieval</h3>
+<p class="txt">Pertanyaan di-embed dengan model yang sama. Chroma mengembalikan <b>k chunk terdekat</b> (default 4), opsional dibatasi satu dokumen lewat filter <span class="mono">where</span>. Skor kemiripan = <span class="mono">1 − jarak</span>.</p>
+<span class="fn">rag.py · retrieve</span>
+</div>
+</div>
+
+<div class="card step">
+<div class="num">6</div>
+<div>
+<h3>Menyusun prompt</h3>
+<p class="txt">Chunk diberi nomor dan label sumber. System prompt memerintahkan: jawab hanya dari konteks, sebut sumber sebagai <span class="mono">[n]</span>, dan nyatakan "tidak ditemukan" bila jawabannya tidak ada.</p>
+<pre style="margin-top:12px">Konteks:
+[1] (peraturan-polri-no-4-tahun-2026.pdf, hal. 12)
+...teks chunk...
+
+[2] (...)
+
+Pertanyaan: Berapa lama paling lama Sidang KKEP...
+Jawaban:</pre>
+<span class="fn">rag.py · build_prompt, SYSTEM_PROMPT</span>
+</div>
+</div>
+
+<div class="card step">
+<div class="num">7</div>
+<div>
+<h3>Generasi</h3>
+<p class="txt">Prompt dikirim ke <b>SEA-LION lewat Ollama</b> (streaming, temperature 0,2). Token mengalir satu per satu. Keluarannya dipisah jadi <span class="mono">thinking</span> (proses berpikir) dan <span class="mono">content</span> (jawaban), sehingga UI bisa menampilkan keduanya.</p>
+<span class="fn">rag.py · generate_events</span>
+</div>
+</div>
+
+<div class="card step">
+<div class="num">8</div>
+<div>
+<h3>Antarmuka</h3>
+<p class="txt">Streamlit menampilkan jawaban streaming beserta daftar sumber (file dan halaman), dan menyimpan riwayat ke <span class="mono">chat_history.json</span>. Halaman Pengaturan mengubah k, filter dokumen, dan temperature tanpa mengubah kode.</p>
+<span class="fn">app.py · views/</span>
+</div>
+</div>
+</section>
+
+<!-- FASE 3 -->
+<section class="sec">
+<div class="phase"><span class="badge" style="background:#B45309">FASE 3</span><h2>Evaluasi</h2></div>
+<div class="grid2">
+<div class="card">
+<h3 style="font-size:19px;margin-bottom:8px">Retrieval, tanpa LLM</h3>
+<p class="txt muted" style="font-size:15px;line-height:1.55">Ambil top-8 untuk tiap pertanyaan uji, lalu cek apakah ada chunk dari file yang benar yang memuat frasa bukti. Dari peringkat itu dihitung <b>hit-rate@k</b> dan <b>MRR@k</b>.</p>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700;color:#0F6B6B;margin-top:10px">76,9% <span style="font-size:15px;font-weight:500;color:#4A5563">hit-rate @ k=4</span></div>
+</div>
+<div class="card">
+<h3 style="font-size:19px;margin-bottom:8px">Generasi, dengan LLM</h3>
+<p class="txt muted" style="font-size:15px;line-height:1.55">Jalankan pipeline penuh (k=4), cek kata kunci jawaban, dan cek apakah pertanyaan di luar dokumen ditolak.</p>
+<div style="font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700;color:#B45309;margin-top:10px">69,2% <span style="font-size:15px;font-weight:500;color:#4A5563">akurasi jawaban (setelah koreksi)</span></div>
+</div>
+</div>
+</section>
+
+<!-- Catatan -->
+<section class="sec">
+<h2>Yang perlu diketahui</h2>
+<div class="grid3">
+<div class="card" style="border-top:4px solid #B45309">
+<h3 style="font-size:17px;margin-bottom:6px">Indeks dibangun ulang total</h3>
+<p class="txt muted" style="font-size:14.5px;line-height:1.5"><span class="mono">build_index</span> memakai <span class="mono">reset=True</span>: koleksi lama dihapus. Menambah satu dokumen berarti menghitung ulang semuanya.</p>
+</div>
+<div class="card" style="border-top:4px solid #B45309">
+<h3 style="font-size:17px;margin-bottom:6px">Hanya pencarian vektor</h3>
+<p class="txt muted" style="font-size:14.5px;line-height:1.5">Istilah persis seperti "CPPOB" sering kalah oleh chunk yang topiknya mirip. Ini sumber kegagalan retrieval.</p>
+</div>
+<div class="card" style="border-top:4px solid #B45309">
+<h3 style="font-size:17px;margin-bottom:6px">Chunk bukan per pasal</h3>
+<p class="txt muted" style="font-size:14.5px;line-height:1.5">Pemotongan per kalimat dapat memecah satu pasal atau definisi ke dua chunk.</p>
+</div>
+</div>
+</section>
+
+<footer class="card teal">
+<div class="eyebrow" style="color:#CFE6E3">Ringkasan</div>
+<div class="mono" style="margin-top:10px;line-height:1.8;font-size:13.5px">
+Indeks &nbsp;: PDF → teks per halaman → chunk 800 kar. → vektor 384-dim (e5) → Chroma (HNSW, cosine)<br>
+Tanya &nbsp;&nbsp;: pertanyaan → vektor → top-4 chunk → prompt + sumber → SEA-LION → jawaban [n]
+</div>
+</footer>
+
+</div>
+</body>
+</html>

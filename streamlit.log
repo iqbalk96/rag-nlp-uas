@@ -128,3 +128,4 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 2026-12-14 18:47:55.986 ::1:63579 - "GET /static/js/unzip.CWcY43jp.js HTTP/1.1" 200
 2026-12-14 18:47:56.105 ::1:52469 - "GET /static/js/record.esm.B7bXhv-Z.js HTTP/1.1" 200
 2026-12-14 18:47:56.106 ::1:63579 - "GET /static/js/wavesurfer.esm.D1uE2yRn.js HTTP/1.1" 200
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  19%|#8        | 37/199 [00:00<00:00, 339.36it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 1471.83it/s]
